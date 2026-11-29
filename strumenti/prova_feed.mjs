@@ -6,7 +6,9 @@ import fs from 'node:fs';
 
 const FILE = new URL('../dati/fonti.json', import.meta.url);
 const RAPPORTO = new URL('./rapporto_feed.md', import.meta.url);
-const GIORNI_MAX = 7;          // un feed fermo da piu di 7 giorni viene scartato
+// Un feed fermo da piu di 100 giorni viene scartato. Non 7: le fonti ufficiali escono una volta
+// al mese (CPI, NFP) o ogni tre mesi (BNS), e il fattorino mostra comunque solo le ultime 48 ore.
+const GIORNI_MAX = 100;
 const ATTESA_MS = 15000;
 const IN_PARALLELO = 6;
 
@@ -23,7 +25,7 @@ async function prova(url) {
     if (!blocchi.length) return { ok: false, motivo: 'nessuna notizia trovata (forse non e un feed)', ms: Date.now() - inizio };
     let ultima = 0;
     for (const b of blocchi.slice(0, 50)) {
-      const m = b.match(/<(pubDate|published|updated|dc:date)[^>]*>([\s\S]*?)<\/\1>/i);
+      const m = b.match(/<(pubDate|published|updated|dc:date|a10:updated)[^>]*>([\s\S]*?)<\/\1>/i);
       const d = m ? Date.parse(m[2].replace(/<!\[CDATA\[|\]\]>/g, '').trim()) : NaN;
       if (Number.isFinite(d) && d > ultima) ultima = d;
     }

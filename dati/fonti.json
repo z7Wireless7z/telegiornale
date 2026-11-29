@@ -10,7 +10,7 @@
    "id": "federal-reserve-monetary-policy",
    "nome": "Federal Reserve - Monetary Policy",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -28,7 +28,7 @@
    "id": "federal-reserve-speeches-testimony",
    "nome": "Federal Reserve - Speeches & Testimony",
    "url": "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -46,7 +46,7 @@
    "id": "bce-press-releases-speeches",
    "nome": "BCE - Press Releases & Speeches",
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -64,7 +64,7 @@
    "id": "bce-statistical-press-releases",
    "nome": "BCE - Statistical Press Releases",
    "url": "https://www.ecb.europa.eu/rss/statpress.html",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -81,7 +81,7 @@
    "id": "bank-of-japan-whats-new-en",
    "nome": "Bank of Japan - What's New (EN)",
    "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -99,7 +99,7 @@
    "id": "bank-of-japan-whats-new-jp",
    "nome": "Bank of Japan - What's New (JP)",
    "url": "https://www.boj.or.jp/rss/whatsnew.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -116,7 +116,7 @@
    "id": "bank-of-england-news-mpc",
    "nome": "Bank of England - News & MPC",
    "url": "https://www.bankofengland.co.uk/rss/news",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -134,7 +134,7 @@
    "id": "bank-of-england-speeches",
    "nome": "Bank of England - Speeches",
    "url": "https://www.bankofengland.co.uk/rss/speeches",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -152,7 +152,7 @@
    "id": "swiss-national-bank-monetary-policy",
    "nome": "Swiss National Bank - Monetary Policy",
    "url": "https://www.snb.ch/public/rss/en/mopo",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -170,7 +170,7 @@
    "id": "swiss-national-bank-all-news",
    "nome": "Swiss National Bank - All News",
    "url": "https://www.snb.ch/public/rss/en/news",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -188,7 +188,7 @@
    "id": "peoples-bank-of-china-pboc",
    "nome": "People's Bank of China (PBoC)",
    "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -205,7 +205,7 @@
    "id": "bis-central-bankers-speeches",
    "nome": "BIS - Central Bankers' Speeches",
    "url": "https://www.bis.org/doclist/cbspeeches.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -222,7 +222,7 @@
    "id": "u-s-bls-principal-economic-indicators",
    "nome": "U.S. BLS - Principal Economic Indicators",
    "url": "https://www.bls.gov/feed/bls_latest.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -239,7 +239,7 @@
    "id": "u-s-bls-cpi-inflazione-usa",
    "nome": "U.S. BLS - CPI (Inflazione USA)",
    "url": "https://www.bls.gov/feed/cpi.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -257,7 +257,7 @@
    "id": "u-s-bls-employment-situation-nfp",
    "nome": "U.S. BLS - Employment Situation (NFP)",
    "url": "https://www.bls.gov/feed/empsit.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -275,7 +275,7 @@
    "id": "u-s-bls-ppi",
    "nome": "U.S. BLS - PPI",
    "url": "https://www.bls.gov/feed/ppi.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -292,7 +292,7 @@
    "id": "u-s-bls-jolts",
    "nome": "U.S. BLS - JOLTS",
    "url": "https://www.bls.gov/feed/jolts.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -309,7 +309,7 @@
    "id": "u-s-bea-gdp-pce-inflation",
    "nome": "U.S. BEA - GDP & PCE Inflation",
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -327,7 +327,7 @@
    "id": "u-s-census-bureau-press-releases",
    "nome": "U.S. Census Bureau - Press Releases",
    "url": "https://www.census.gov/newsroom/press-releases.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -344,7 +344,7 @@
    "id": "eurostat-news-releases",
    "nome": "Eurostat - News Releases",
    "url": "https://ec.europa.eu/eurostat/en/search?p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_resource_id=atom&_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_EURNEW",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -361,7 +361,7 @@
    "id": "uk-ons-via-gov-uk-atom",
    "nome": "UK ONS (via GOV.UK Atom)",
    "url": "https://www.gov.uk/search/research-and-statistics.atom?content_store_document_type=statistics_published&organisations%5B%5D=office-for-national-statistics",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -378,7 +378,7 @@
    "id": "investinglive-ex-forexlive-all-breaking",
    "nome": "investingLive (ex ForexLive) - All Breaking",
    "url": "https://investinglive.com/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -396,7 +396,7 @@
    "id": "investinglive-central-banks",
    "nome": "investingLive - Central Banks",
    "url": "https://investinglive.com/feed/centralbank",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -413,7 +413,7 @@
    "id": "fxstreet-latest-news",
    "nome": "FXStreet - Latest News",
    "url": "https://www.fxstreet.com/rss/news",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -431,7 +431,7 @@
    "id": "bloomberg-markets",
    "nome": "Bloomberg - Markets",
    "url": "https://feeds.bloomberg.com/markets/news.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -448,7 +448,7 @@
    "id": "wall-street-journal-markets",
    "nome": "Wall Street Journal - Markets",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -465,7 +465,7 @@
    "id": "marketwatch-top-stories",
    "nome": "MarketWatch - Top Stories",
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -482,7 +482,7 @@
    "id": "investing-com-forex-news",
    "nome": "Investing.com - Forex News",
    "url": "https://www.investing.com/rss/news_1.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -499,7 +499,7 @@
    "id": "investing-com-commodities-futures",
    "nome": "Investing.com - Commodities & Futures",
    "url": "https://www.investing.com/rss/news_11.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -516,7 +516,7 @@
    "id": "mining-com",
    "nome": "MINING.COM",
    "url": "https://www.mining.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -533,7 +533,7 @@
    "id": "myfxbook-streaming-forex-news",
    "nome": "Myfxbook - Streaming Forex News",
    "url": "https://www.myfxbook.com/rss/latest-forex-news",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -550,7 +550,7 @@
    "id": "sec-press-releases",
    "nome": "SEC - Press Releases",
    "url": "https://www.sec.gov/news/pressreleases.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -568,7 +568,7 @@
    "id": "sec-edgar-nuovi-filing-s-1-atom",
    "nome": "SEC EDGAR - Nuovi Filing S-1 (Atom)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=S-1&dateb=&owner=include&count=40&search_text=&output=atom",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -583,9 +583,9 @@
   },
   {
    "id": "cftc-press-releases",
-   "nome": "CFTC - Press Releases",
-   "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
-   "stato": "da_provare",
+   "nome": "CFTC (via Google News)",
+   "url": "https://news.google.com/rss/search?q=site:cftc.gov+when:7d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -597,13 +597,13 @@
    "asset_ricerca": "BTC, oro, memecoin",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser."
+   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser. | il sito cftc.gov blocca i programmi (errore 403): si passa da Google News"
   },
   {
    "id": "esma-news-mica-ue",
    "nome": "ESMA - News (MiCA UE)",
    "url": "https://www.esma.europa.eu/rss.xml",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -621,7 +621,7 @@
    "id": "eba-news-mica-stablecoin-ue",
    "nome": "EBA - News (MiCA Stablecoin UE)",
    "url": "https://www.eba.europa.eu/rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -638,7 +638,7 @@
    "id": "the-block",
    "nome": "The Block",
    "url": "https://www.theblock.co/rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -656,7 +656,7 @@
    "id": "coindesk",
    "nome": "CoinDesk",
    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -674,7 +674,7 @@
    "id": "wu-blockchain-substack",
    "nome": "Wu Blockchain (Substack)",
    "url": "https://wublock.substack.com/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -691,7 +691,7 @@
    "id": "decrypt",
    "nome": "Decrypt",
    "url": "https://decrypt.co/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -709,7 +709,7 @@
    "id": "protos",
    "nome": "Protos",
    "url": "https://protos.com/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -726,7 +726,7 @@
    "id": "dl-news",
    "nome": "DL News",
    "url": "https://www.dlnews.com/arc/outboundfeeds/rss/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -743,7 +743,7 @@
    "id": "cryptoslate",
    "nome": "CryptoSlate",
    "url": "https://cryptoslate.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -760,7 +760,7 @@
    "id": "bitcoin-magazine",
    "nome": "Bitcoin Magazine",
    "url": "https://bitcoinmagazine.com/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -777,7 +777,7 @@
    "id": "investinglive-cryptocurrency",
    "nome": "investingLive - Cryptocurrency",
    "url": "https://investinglive.com/feed/cryptocurrency",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -794,7 +794,7 @@
    "id": "cointelegraph-main",
    "nome": "Cointelegraph - Main",
    "url": "https://cointelegraph.com/rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -812,7 +812,7 @@
    "id": "investing-com-cryptocurrency",
    "nome": "Investing.com - Cryptocurrency",
    "url": "https://www.investing.com/rss/news_301.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -829,7 +829,7 @@
    "id": "globenewswire-press-releases",
    "nome": "GlobeNewswire - Press Releases",
    "url": "https://www.globenewswire.com/RssFeed/subjectcode/72-Press%20Releases/feedTitle/GlobeNewswire%20-%20Press%20Releases",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -846,7 +846,7 @@
    "id": "coinbase-global-sec-edgar-atom",
    "nome": "Coinbase Global - SEC EDGAR (Atom)",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679788&type=&dateb=&owner=include&count=40&output=atom",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -863,7 +863,7 @@
    "id": "cointelegraph-hacks",
    "nome": "Cointelegraph - Hacks",
    "url": "https://cointelegraph.com/rss/tag/hacks",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -880,7 +880,7 @@
    "id": "rekt-news",
    "nome": "Rekt News",
    "url": "https://rekt.news/rss/feed.xml",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -898,7 +898,7 @@
    "id": "web3-is-going-just-great",
    "nome": "Web3 is Going Just Great",
    "url": "https://web3isgoinggreat.com/feed.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -915,7 +915,7 @@
    "id": "trail-of-bits-blog",
    "nome": "Trail of Bits Blog",
    "url": "https://blog.trailofbits.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -932,7 +932,7 @@
    "id": "solana-forum-latest",
    "nome": "Solana Forum - Latest",
    "url": "https://forum.solana.com/latest.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -949,7 +949,7 @@
    "id": "ethereum-foundation-blog",
    "nome": "Ethereum Foundation Blog",
    "url": "https://blog.ethereum.org/feed.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -966,7 +966,7 @@
    "id": "eia-press-releases",
    "nome": "EIA - Press Releases",
    "url": "https://www.eia.gov/rss/press_rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -984,7 +984,7 @@
    "id": "eia-whats-new",
    "nome": "EIA - What's New",
    "url": "https://www.eia.gov/about/new/wntest3.php",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1001,7 +1001,7 @@
    "id": "eia-today-in-energy",
    "nome": "EIA - Today in Energy",
    "url": "https://www.eia.gov/rss/todayinenergy.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -1019,7 +1019,7 @@
    "id": "oilprice-com-main",
    "nome": "Oilprice.com - Main",
    "url": "https://oilprice.com/rss/main",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1036,7 +1036,7 @@
    "id": "rigzone-latest-news",
    "nome": "Rigzone - Latest News",
    "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1053,7 +1053,7 @@
    "id": "wto-latest-news",
    "nome": "WTO - Latest News",
    "url": "https://www.wto.org/library/rss/latest_news_e.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1070,7 +1070,7 @@
    "id": "u-s-federal-register-all-documents",
    "nome": "U.S. Federal Register - All Documents",
    "url": "https://www.federalregister.gov/api/v1/documents.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1087,7 +1087,7 @@
    "id": "white-house-presidential-actions",
    "nome": "White House - Presidential Actions",
    "url": "https://www.whitehouse.gov/presidential-actions/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1104,7 +1104,7 @@
    "id": "u-s-dept-of-defense-pentagono",
    "nome": "U.S. Dept. of Defense (Pentagono)",
    "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?max=10&ContentType=1&Site=945",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1121,7 +1121,7 @@
    "id": "consiglio-dellunione-europea-press",
    "nome": "Consiglio dell'Unione Europea - Press",
    "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1138,7 +1138,7 @@
    "id": "uk-ofsi-financial-sanctions-atom",
    "nome": "UK OFSI - Financial Sanctions (Atom)",
    "url": "https://www.gov.uk/search/all.atom?organisations%5B%5D=office-of-financial-sanctions-implementation",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1155,7 +1155,7 @@
    "id": "associated-press-via-flipboard",
    "nome": "Associated Press (via Flipboard)",
    "url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1172,7 +1172,7 @@
    "id": "cnbc-top-news",
    "nome": "CNBC - Top News",
    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1189,7 +1189,7 @@
    "id": "wall-street-journal-us-business",
    "nome": "Wall Street Journal - US Business",
    "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1206,7 +1206,7 @@
    "id": "axios",
    "nome": "Axios",
    "url": "https://api.axios.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1223,7 +1223,7 @@
    "id": "white-house-news",
    "nome": "White House - News",
    "url": "https://www.whitehouse.gov/news/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1240,7 +1240,7 @@
    "id": "south-china-morning-post-china",
    "nome": "South China Morning Post - China",
    "url": "https://www.scmp.com/rss/4/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1257,7 +1257,7 @@
    "id": "south-china-morning-post-economy",
    "nome": "South China Morning Post - Economy",
    "url": "https://www.scmp.com/rss/318421/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1274,7 +1274,7 @@
    "id": "cgtn-business",
    "nome": "CGTN - Business",
    "url": "https://www.cgtn.com/subscribe/rss/section/business.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1291,7 +1291,7 @@
    "id": "asia-times",
    "nome": "Asia Times",
    "url": "https://asiatimes.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1308,7 +1308,7 @@
    "id": "kyodo-news",
    "nome": "Kyodo News+",
    "url": "https://english.kyodonews.net/rss/kyodonews-fzone.xml",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1325,7 +1325,7 @@
    "id": "nikkei-asia",
    "nome": "Nikkei Asia",
    "url": "https://asia.nikkei.com/rss/feed/nar",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1342,7 +1342,7 @@
    "id": "the-japan-times",
    "nome": "The Japan Times",
    "url": "https://www.japantimes.co.jp/feed",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1359,7 +1359,7 @@
    "id": "ministero-finanze-giappone-mof",
    "nome": "Ministero Finanze Giappone (MoF)",
    "url": "https://www.mof.go.jp/news.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1376,7 +1376,7 @@
    "id": "nhk-news-jp",
    "nome": "NHK News (JP)",
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1393,7 +1393,7 @@
    "id": "destatis-statistica-germania",
    "nome": "Destatis (Statistica Germania)",
    "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -1411,7 +1411,7 @@
    "id": "deutsche-bundesbank-speeches",
    "nome": "Deutsche Bundesbank - Speeches",
    "url": "https://www.bundesbank.de/service/rss/en/633296/feed.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -1429,7 +1429,7 @@
    "id": "handelsblatt-top-themen",
    "nome": "Handelsblatt - Top-Themen",
    "url": "https://www.handelsblatt.com/contentexport/feed/top-themen/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1446,7 +1446,7 @@
    "id": "politico-europe",
    "nome": "POLITICO Europe",
    "url": "https://www.politico.eu/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1463,7 +1463,7 @@
    "id": "ansa-economia",
    "nome": "ANSA - Economia",
    "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1480,7 +1480,7 @@
    "id": "financial-times-home",
    "nome": "Financial Times - Home",
    "url": "https://www.ft.com/rss/home",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1497,7 +1497,7 @@
    "id": "hm-treasury-gov-uk-atom",
    "nome": "HM Treasury (GOV.UK Atom)",
    "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-treasury",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1514,7 +1514,7 @@
    "id": "bbc-news-business",
    "nome": "BBC News - Business",
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1531,7 +1531,7 @@
    "id": "sky-news-home",
    "nome": "Sky News - Home",
    "url": "https://feeds.skynews.com/feeds/rss/home.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1548,7 +1548,7 @@
    "id": "news-service-bund-governo-svizzero",
    "nome": "News Service Bund (Governo Svizzero)",
    "url": "https://www.newsd.admin.ch/newsd/feeds/rss?lang=de&org-nr=1&offer-nr=308",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1565,7 +1565,7 @@
    "id": "srf-news-svizzera",
    "nome": "SRF News (Svizzera)",
    "url": "https://www.srf.ch/news/bnf/rss/1926",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1582,7 +1582,7 @@
    "id": "swi-swissinfo-ch-top-news",
    "nome": "SWI swissinfo.ch - Top News",
    "url": "https://cdn.prod.swi-services.ch/rss/fre/rssxml/top-news/rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1599,7 +1599,7 @@
    "id": "banca-centrale-di-russia-cbr",
    "nome": "Banca Centrale di Russia (CBR)",
    "url": "http://www.cbr.ru/rss/RssPress",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -1617,7 +1617,7 @@
    "id": "tass",
    "nome": "TASS",
    "url": "https://tass.com/rss/v2.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1634,7 +1634,7 @@
    "id": "the-moscow-times",
    "nome": "The Moscow Times",
    "url": "https://www.themoscowtimes.com/rss/news",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1651,7 +1651,7 @@
    "id": "meduza-en",
    "nome": "Meduza (EN)",
    "url": "https://meduza.io/rss/en/all",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1668,7 +1668,7 @@
    "id": "the-kyiv-independent",
    "nome": "The Kyiv Independent",
    "url": "https://kyivindependent.com/news-archive/rss/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1685,7 +1685,7 @@
    "id": "al-jazeera-english",
    "nome": "Al Jazeera English",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -1703,7 +1703,7 @@
    "id": "the-times-of-israel",
    "nome": "The Times of Israel",
    "url": "https://www.timesofisrael.com/feed/",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1720,7 +1720,7 @@
    "id": "al-monitor",
    "nome": "Al-Monitor",
    "url": "https://www.al-monitor.com/rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1737,7 +1737,7 @@
    "id": "iran-international-en",
    "nome": "Iran International (EN)",
    "url": "https://www.iranintl.com/en/feed",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1754,7 +1754,7 @@
    "id": "middle-east-eye",
    "nome": "Middle East Eye",
    "url": "https://www.middleeasteye.net/rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "gemini"
    ],
@@ -1771,7 +1771,7 @@
    "id": "fed-tutti-i-comunicati",
    "nome": "Fed - tutti i comunicati",
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1788,7 +1788,7 @@
    "id": "bce-pubblicazioni",
    "nome": "BCE - pubblicazioni",
    "url": "https://www.ecb.europa.eu/rss/pub.html",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1805,7 +1805,7 @@
    "id": "bns-comunicati",
    "nome": "BNS - Comunicati",
    "url": "https://www.snb.ch/public/rss/en/pressrel",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1822,7 +1822,7 @@
    "id": "bns-annunci-ad-hoc",
    "nome": "BNS - Annunci ad hoc",
    "url": "https://www.snb.ch/public/rss/en/adhoc",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1839,7 +1839,7 @@
    "id": "fxstreet-crypto",
    "nome": "FXStreet - crypto",
    "url": "https://www.fxstreet.com/rss/crypto",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1856,7 +1856,7 @@
    "id": "sky-news-business",
    "nome": "Sky News - Business",
    "url": "https://feeds.skynews.com/feeds/rss/business.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1873,7 +1873,7 @@
    "id": "sky-news-world",
    "nome": "Sky News - World",
    "url": "https://feeds.skynews.com/feeds/rss/world.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1890,7 +1890,7 @@
    "id": "cftc-enforcement",
    "nome": "CFTC - enforcement",
    "url": "https://www.cftc.gov/RSS/RSSENF/rssenf.xml",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1907,7 +1907,7 @@
    "id": "coinbase-status",
    "nome": "Coinbase - Status",
    "url": "https://status.coinbase.com/history.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1924,7 +1924,7 @@
    "id": "coinbase-exchange-status",
    "nome": "Coinbase Exchange - Status",
    "url": "https://status.exchange.coinbase.com/history.rss",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1939,9 +1939,9 @@
   },
   {
    "id": "opec-notizie",
-   "nome": "OPEC - notizie",
-   "url": "https://www.opec.org/opec_web/en/news.rss",
-   "stato": "da_provare",
+   "nome": "OPEC (via Google News)",
+   "url": "https://news.google.com/rss/search?q=OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1952,13 +1952,13 @@
    "asset_ricerca": "petrolio, oro",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Claude: da verificare. Gemini: vecchio feed fermo"
+   "note": "Claude: da verificare. Gemini: vecchio feed fermo | il sito opec.org blocca i programmi (errore 403): si passa da Google News"
   },
   {
    "id": "reuters-business-via-google-news",
    "nome": "Reuters Business (via Google News)",
-   "url": "https://news.google.com/rss/search?q=site:reuters.com/business+when:1h&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com/business+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1975,7 +1975,7 @@
    "id": "reuters-oro-via-google-news",
    "nome": "Reuters oro (via Google News)",
    "url": "https://news.google.com/rss/search?q=gold+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -1991,8 +1991,8 @@
   {
    "id": "reuters-materie-prime-via-google-news",
    "nome": "Reuters materie prime (via Google News)",
-   "url": "https://news.google.com/rss/search?q=(OPEC+OR+oil+OR+sanctions)+site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "url": "https://news.google.com/rss/search?q=(OPEC+OR+oil+OR+sanctions)+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2009,7 +2009,7 @@
    "id": "reuters-usa-via-google-news",
    "nome": "Reuters USA (via Google News)",
    "url": "https://news.google.com/rss/search?q=site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2026,7 +2026,7 @@
    "id": "banca-popolare-cinese-via-google-news",
    "nome": "Banca Popolare Cinese (via Google News)",
    "url": "https://news.google.com/rss/search?q=PBOC+OR+%22loan+prime+rate%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2043,7 +2043,7 @@
    "id": "reuters-cina-via-google-news",
    "nome": "Reuters Cina (via Google News)",
    "url": "https://news.google.com/rss/search?q=China+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2060,7 +2060,7 @@
    "id": "banca-del-giappone-e-yen-via-google-news",
    "nome": "Banca del Giappone e yen (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22Bank+of+Japan%22+OR+Ueda+OR+%22yen+intervention%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2077,7 +2077,7 @@
    "id": "reuters-russia-e-sanzioni-via-google-news",
    "nome": "Reuters Russia e sanzioni (via Google News)",
    "url": "https://news.google.com/rss/search?q=Russia+sanctions+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2094,7 +2094,7 @@
    "id": "reuters-medio-oriente-via-google-news",
    "nome": "Reuters Medio Oriente (via Google News)",
    "url": "https://news.google.com/rss/search?q=(Iran+OR+Israel+OR+Saudi)+site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2111,7 +2111,7 @@
    "id": "memecoin-pump-fun-bonk-pepe-via-google-news",
    "nome": "Memecoin pump.fun BONK PEPE (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22pump.fun%22+OR+BONK+OR+PEPE+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2128,7 +2128,7 @@
    "id": "bitget-e-bgb-via-google-news",
    "nome": "Bitget e BGB (via Google News)",
    "url": "https://news.google.com/rss/search?q=Bitget+OR+BGB+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -2146,7 +2146,7 @@
    "id": "kitco-oro-via-google-news",
    "nome": "Kitco oro (via Google News)",
    "url": "https://news.google.com/rss/search?q=site:kitco.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -2164,7 +2164,7 @@
    "id": "balene-e-movimenti-on-chain-via-google-news",
    "nome": "Balene e movimenti on-chain (via Google News)",
    "url": "https://news.google.com/rss/search?q=Lookonchain+OR+Arkham+OR+%22Whale+Alert%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "claude",
     "gemini"
@@ -2182,7 +2182,7 @@
    "id": "intelligenza-artificiale-via-google-news-italian",
    "nome": "Intelligenza artificiale (via Google News, italiano)",
    "url": "https://news.google.com/rss/search?q=%22intelligenza+artificiale%22+when:1d&hl=it&gl=IT&ceid=IT:it",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "piano"
    ],
@@ -2199,7 +2199,7 @@
    "id": "intelligenza-artificiale-via-google-news-inglese",
    "nome": "Intelligenza artificiale (via Google News, inglese)",
    "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+%22Google+Gemini%22+OR+Nvidia)+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "piano"
    ],
@@ -2216,7 +2216,7 @@
    "id": "il-sole-24-ore-finanza",
    "nome": "Il Sole 24 Ore - Finanza",
    "url": "https://www.ilsole24ore.com/rss/finanza.xml",
-   "stato": "da_provare",
+   "stato": "funziona",
    "trovata_da": [
     "piano"
    ],
