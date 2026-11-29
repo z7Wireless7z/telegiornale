@@ -2110,7 +2110,7 @@
   {
    "id": "memecoin-pump-fun-bonk-pepe-via-google-news",
    "nome": "Memecoin pump.fun BONK PEPE (via Google News)",
-   "url": "https://news.google.com/rss/search?q=%22pump.fun%22+OR+BONK+OR+PEPE+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "url": "https://news.google.com/rss/search?q=(%22pump.fun%22+OR+BONK+OR+PEPE)+(memecoin+OR+%22meme+coin%22+OR+crypto+OR+token)+when%3A1d&hl=en-US&gl=US&ceid=US:en",
    "stato": "funziona",
    "trovata_da": [
     "claude"
@@ -2122,12 +2122,12 @@
    "asset_ricerca": "PEPE, BONK, PUMP",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Molto rumore: tenere solo testate serie"
+   "note": "Molto rumore: tenere solo testate serie | PEPE e BONK da soli pescavano hotel e altro: si chiede anche una parola crypto"
   },
   {
    "id": "bitget-e-bgb-via-google-news",
    "nome": "Bitget e BGB (via Google News)",
-   "url": "https://news.google.com/rss/search?q=Bitget+OR+BGB+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "url": "https://news.google.com/rss/search?q=Bitget+OR+%22BGB+token%22+OR+%22Bitget+Token%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
    "stato": "funziona",
    "trovata_da": [
     "claude",
@@ -2140,7 +2140,7 @@
    "asset_ricerca": "BGB",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Bitget non ha RSS pubblico: lo consigliano entrambe le ricerche"
+   "note": "Bitget non ha RSS pubblico: lo consigliano entrambe le ricerche | la sigla BGB da sola pescava la polizia di frontiera del Bangladesh (Border Guard Bangladesh)"
   },
   {
    "id": "kitco-oro-via-google-news",
@@ -2163,7 +2163,7 @@
   {
    "id": "balene-e-movimenti-on-chain-via-google-news",
    "nome": "Balene e movimenti on-chain (via Google News)",
-   "url": "https://news.google.com/rss/search?q=Lookonchain+OR+Arkham+OR+%22Whale+Alert%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "url": "https://news.google.com/rss/search?q=(Lookonchain+OR+%22Arkham+Intelligence%22+OR+%22Whale+Alert%22)+when%3A1d&hl=en-US&gl=US&ceid=US:en",
    "stato": "funziona",
    "trovata_da": [
     "claude",
@@ -2176,7 +2176,7 @@
    "asset_ricerca": "BTC, memecoin",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Whale Alert e Lookonchain non hanno RSS"
+   "note": "Whale Alert e Lookonchain non hanno RSS | Arkham da solo pescava il videogioco Batman Arkham"
   },
   {
    "id": "intelligenza-artificiale-via-google-news-italian",
