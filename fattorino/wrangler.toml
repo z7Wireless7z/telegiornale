@@ -9,6 +9,6 @@ compatibility_date = "2026-11-01"
 [cache]
 enabled = true
 
-[vars]
-# Un tuo contatto: la SEC (e qualche altro sito) lo chiede nello User-Agent.
-CONTATTO = "metti-qui-la-tua-email@example.com"
+# CONTATTO: la tua email, che la SEC (e qualche altro sito) chiede nello User-Agent.
+# Non sta in questo file perche' il repository e' pubblico: e' salvata come segreto su Cloudflare
+# con "npx wrangler secret put CONTATTO". Se manca, il fattorino usa un contatto di riserva.
