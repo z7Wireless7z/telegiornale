@@ -1,0 +1,14 @@
+# Configurazione del fattorino su Cloudflare (piano gratuito)
+name = "telegiornale-fattorino"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Memoria di Cloudflare davanti al fattorino: se l'app chiede la stessa cosa entro 10 minuti,
+# risponde la memoria e il fattorino non lavora. Serve Wrangler 4.69.0 o piu recente.
+# Se il caricamento da errore per questo blocco, cancellalo: c'e comunque la memoria di riserva.
+[cache]
+enabled = true
+
+[vars]
+# Un tuo contatto: la SEC (e qualche altro sito) lo chiede nello User-Agent.
+CONTATTO = "metti-qui-la-tua-email@example.com"

@@ -1,0 +1,3026 @@
+{
+ "versione": "2026-11-29",
+ "spiegazione": "Rubrica delle fonti del fattorino. stato: da_provare / funziona / non_funziona (lo aggiorna strumenti/prova_feed.mjs). trovata_da: quale ricerca ha trovato la fonte.",
+ "calendario": {
+  "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
+  "nota": "Calendario economico Forex Factory: scaricare al massimo poche volte al giorno"
+ },
+ "fonti": [
+  {
+   "id": "federal-reserve-monetary-policy",
+   "nome": "Federal Reserve - Monetary Policy",
+   "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "oro, dollaro, BTC, memecoin, BGB",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati FOMC su tassi e bilancio; disponibile anche press_all.xml per tutti i comunicati."
+  },
+  {
+   "id": "federal-reserve-speeches-testimony",
+   "nome": "Federal Reserve - Speeches & Testimony",
+   "url": "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio testo)",
+   "asset_ricerca": "oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Discorsi e audizioni di Kevin Warsh, Waller, Jefferson, Bowman, Powell; speeches.xml pubblica ~2 volte/sett."
+  },
+  {
+   "id": "bce-press-releases-speeches",
+   "nome": "BCE - Press Releases & Speeches",
+   "url": "https://www.ecb.europa.eu/rss/press.html",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "euro, oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Decisioni tassi, conferenze stampa e discorsi Lagarde/Board; estensione .html ma formato XML RSS."
+  },
+  {
+   "id": "bce-statistical-press-releases",
+   "nome": "BCE - Statistical Press Releases",
+   "url": "https://www.ecb.europa.eu/rss/statpress.html",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Statistiche monetarie M3, prestiti bancari e bilancia pagamenti area euro."
+  },
+  {
+   "id": "bank-of-japan-whats-new-en",
+   "nome": "Bank of Japan - What's New (EN)",
+   "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo / pochi secondi",
+   "asset_ricerca": "yen, dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati MPM, Summary of Opinions, discorsi Ueda, Tankan (~9/sett.)."
+  },
+  {
+   "id": "bank-of-japan-whats-new-jp",
+   "nome": "Bank of Japan - What's New (JP)",
+   "url": "https://www.boj.or.jp/rss/whatsnew.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "JP",
+   "velocita": "Istantaneo (prima della versione EN)",
+   "asset_ricerca": "yen, dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Versione giapponese originale; utile con filtro keyword kanji per anticipare la traduzione inglese."
+  },
+  {
+   "id": "bank-of-england-news-mpc",
+   "nome": "Bank of England - News & MPC",
+   "url": "https://www.bankofengland.co.uk/rss/news",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "sterlina, euro, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Decisioni MPC sul Bank Rate, minute e comunicati di stabilita finanziaria."
+  },
+  {
+   "id": "bank-of-england-speeches",
+   "nome": "Bank of England - Speeches",
+   "url": "https://www.bankofengland.co.uk/rss/speeches",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio testo)",
+   "asset_ricerca": "sterlina, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Discorsi del Governatore Andrew Bailey e dei membri MPC (~2/sett.)."
+  },
+  {
+   "id": "swiss-national-bank-monetary-policy",
+   "nome": "Swiss National Bank - Monetary Policy",
+   "url": "https://www.snb.ch/public/rss/en/mopo",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "franco svizzero, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Valutazioni trimestrali di politica monetaria SNB in formato RSS 1.0."
+  },
+  {
+   "id": "swiss-national-bank-all-news",
+   "nome": "Swiss National Bank - All News",
+   "url": "https://www.snb.ch/public/rss/en/news",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "franco svizzero, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati generali, discorsi Schlegel, dati riserve valutarie e studi."
+  },
+  {
+   "id": "peoples-bank-of-china-pboc",
+   "nome": "People's Bank of China (PBoC)",
+   "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "ZH",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "yuan, oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Feed ufficiale in cinese verificato attivo (~6/sett.); la versione inglese non ha RSS stabile (da verificare)."
+  },
+  {
+   "id": "bis-central-bankers-speeches",
+   "nome": "BIS - Central Bankers' Speeches",
+   "url": "https://www.bis.org/doclist/cbspeeches.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Minuti / ore",
+   "asset_ricerca": "oro, dollaro, euro, yen, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Aggregatore ufficiale BRI dei discorsi dei banchieri centrali mondiali."
+  },
+  {
+   "id": "u-s-bls-principal-economic-indicators",
+   "nome": "U.S. BLS - Principal Economic Indicators",
+   "url": "https://www.bls.gov/feed/bls_latest.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "oro, dollaro, BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Riepilogo dei principali numeri BLS (CPI, NFP, PPI, salari) al momento del rilascio."
+  },
+  {
+   "id": "u-s-bls-cpi-inflazione-usa",
+   "nome": "U.S. BLS - CPI (Inflazione USA)",
+   "url": "https://www.bls.gov/feed/cpi.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "oro, dollaro, BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicato ufficiale CPI USA; disponibile anche cpi_latest.rss."
+  },
+  {
+   "id": "u-s-bls-employment-situation-nfp",
+   "nome": "U.S. BLS - Employment Situation (NFP)",
+   "url": "https://www.bls.gov/feed/empsit.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "oro, dollaro, BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicato ufficiale Non-Farm Payrolls e tasso di disoccupazione USA."
+  },
+  {
+   "id": "u-s-bls-ppi",
+   "nome": "U.S. BLS - PPI",
+   "url": "https://www.bls.gov/feed/ppi.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Prezzi alla produzione USA."
+  },
+  {
+   "id": "u-s-bls-jolts",
+   "nome": "U.S. BLS - JOLTS",
+   "url": "https://www.bls.gov/feed/jolts.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (10:00 EST)",
+   "asset_ricerca": "oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Offerte di lavoro e turnover del mercato del lavoro USA."
+  },
+  {
+   "id": "u-s-bea-gdp-pce-inflation",
+   "nome": "U.S. BEA - GDP & PCE Inflation",
+   "url": "https://apps.bea.gov/rss/rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "oro, dollaro, BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte ufficiale per PIL USA e inflazione PCE (indicatore chiave per la Fed)."
+  },
+  {
+   "id": "u-s-census-bureau-press-releases",
+   "nome": "U.S. Census Bureau - Press Releases",
+   "url": "https://www.census.gov/newsroom/press-releases.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (08:30 EST)",
+   "asset_ricerca": "dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Vendite al dettaglio (Retail Sales), beni durevoli e bilancia commerciale USA."
+  },
+  {
+   "id": "eurostat-news-releases",
+   "nome": "Eurostat - News Releases",
+   "url": "https://ec.europa.eu/eurostat/en/search?p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_resource_id=atom&_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_EURNEW",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (11:00 CET)",
+   "asset_ricerca": "euro, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Feed Atom ufficiale per inflazione HICP (flash e finale) e PIL Eurozona."
+  },
+  {
+   "id": "uk-ons-via-gov-uk-atom",
+   "nome": "UK ONS (via GOV.UK Atom)",
+   "url": "https://www.gov.uk/search/research-and-statistics.atom?content_store_document_type=statistics_published&organisations%5B%5D=office-for-national-statistics",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Banche centrali e dati",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo / minuti",
+   "asset_ricerca": "sterlina, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Statistiche ufficiali UK (CPI, PIL, lavoro); ~3 post/giorno, filtrare per dati macro."
+  },
+  {
+   "id": "investinglive-ex-forexlive-all-breaking",
+   "nome": "investingLive (ex ForexLive) - All Breaking",
+   "url": "https://investinglive.com/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-3 minuti (tra i piu veloci gratuiti)",
+   "asset_ricerca": "oro, dollaro, euro, yen, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~55 post/giorno; copre dati vs consensus, aste Treasury, fixing PBoC e scadenze opzioni FX."
+  },
+  {
+   "id": "investinglive-central-banks",
+   "nome": "investingLive - Central Banks",
+   "url": "https://investinglive.com/feed/centralbank",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-3 minuti",
+   "asset_ricerca": "oro, dollaro, euro, yen",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Feed dedicato a banche centrali e dichiarazioni sui tassi; disponibile anche /feed/forexorders."
+  },
+  {
+   "id": "fxstreet-latest-news",
+   "nome": "FXStreet - Latest News",
+   "url": "https://www.fxstreet.com/rss/news",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "oro, dollaro, euro, yen",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~64-68 post/giorno; ottimo su XAU/USD, DXY e preview macro; applicare filtri keyword per escludere articoli ripetitivi di analisi tecnica."
+  },
+  {
+   "id": "bloomberg-markets",
+   "nome": "Bloomberg - Markets",
+   "url": "https://feeds.bloomberg.com/markets/news.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "oro, dollaro, euro, yen, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Titoli e brevi sommari gratuiti nel feed RSS, articolo completo a pagamento; disponibile anche feeds.bloomberg.com/economics/news.rss."
+  },
+  {
+   "id": "wall-street-journal-markets",
+   "nome": "Wall Street Journal - Markets",
+   "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti (spesso primo su leak Fed)",
+   "asset_ricerca": "oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Nuovo dominio Dow Jones funzionante (il vecchio feeds.a.dj.com e congelato dal 2025); titoli e sommari gratuiti."
+  },
+  {
+   "id": "marketwatch-top-stories",
+   "nome": "MarketWatch - Top Stories",
+   "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Nuovo dominio Dow Jones attivo; paywall parziale sul sito, titoli/estratti gratuiti in RSS, rapido su rendimenti Treasury e Wall Street."
+  },
+  {
+   "id": "investing-com-forex-news",
+   "nome": "Investing.com - Forex News",
+   "url": "https://www.investing.com/rss/news_1.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "3-10 minuti",
+   "asset_ricerca": "dollaro, euro, yen, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Flusso ad alta frequenza sul forex; utile abbinare news_14.rss per Economy News."
+  },
+  {
+   "id": "investing-com-commodities-futures",
+   "nome": "Investing.com - Commodities & Futures",
+   "url": "https://www.investing.com/rss/news_11.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "3-10 minuti",
+   "asset_ricerca": "oro, petrolio, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Copre oro spot/COMEX, argento e petrolio in tempo reale."
+  },
+  {
+   "id": "mining-com",
+   "nome": "MINING.COM",
+   "url": "https://www.mining.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "15-60 minuti",
+   "asset_ricerca": "oro, metalli",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~7 post/giorno; eccellente su domanda fisica di oro, acquisti delle banche centrali, miniere e metalli critici."
+  },
+  {
+   "id": "myfxbook-streaming-forex-news",
+   "nome": "Myfxbook - Streaming Forex News",
+   "url": "https://www.myfxbook.com/rss/latest-forex-news",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Oro e Forex",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "dollaro, euro, yen, oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "~10 post/giorno verificati; sintesi ordinate di sessione e driver valutari."
+  },
+  {
+   "id": "sec-press-releases",
+   "nome": "SEC - Press Releases",
+   "url": "https://www.sec.gov/news/pressreleases.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "BTC, memecoin, BGB",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Azioni di enforcement, regole crypto e decisioni ETF; richiede User-Agent personalizzato. Esiste anche litigation-releases/rss."
+  },
+  {
+   "id": "sec-edgar-nuovi-filing-s-1-atom",
+   "nome": "SEC EDGAR - Nuovi Filing S-1 (Atom)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=S-1&dateb=&owner=include&count=40&search_text=&output=atom",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (minuti dal deposito)",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Intercetta in tempo reale i depositi di nuovi ETF spot (es. Canary PEPE ETF, Chainlink ETF); richiede User-Agent personalizzato."
+  },
+  {
+   "id": "cftc-press-releases",
+   "nome": "CFTC - Press Releases",
+   "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo / minuti",
+   "asset_ricerca": "BTC, oro, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser."
+  },
+  {
+   "id": "esma-news-mica-ue",
+   "nome": "ESMA - News (MiCA UE)",
+   "url": "https://www.esma.europa.eu/rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "BTC, BGB, stablecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Autorita europea mercati: linee guida MiCA, CASP, derivati, MEV."
+  },
+  {
+   "id": "eba-news-mica-stablecoin-ue",
+   "nome": "EBA - News (MiCA Stablecoin UE)",
+   "url": "https://www.eba.europa.eu/rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "BTC, stablecoin, BGB",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Vigilanza europea su emittenti di stablecoin (ART/EMT) e banche sotto MiCA."
+  },
+  {
+   "id": "the-block",
+   "nome": "The Block",
+   "url": "https://www.theblock.co/rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "~10 post/giorno; paywall parziale sulle analisi Pro, ma breaking news/titoli gratuiti; fonte leader su ETF, exchange, Solana e policy."
+  },
+  {
+   "id": "coindesk",
+   "nome": "CoinDesk",
+   "url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~16 post/giorno; usare questo nuovo URL (il vecchio /feed/ e morto dal 2024)."
+  },
+  {
+   "id": "wu-blockchain-substack",
+   "nome": "Wu Blockchain (Substack)",
+   "url": "https://wublock.substack.com/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "Minuti / giornaliero",
+   "asset_ricerca": "BTC, BGB, PUMP, BONK, PEPE",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~7 post/sett.; essenziale per exchange asiatici (Bitget, Binance, OKX), flussi Asia, regolazione Cina/HK/Corea e report su Pump.fun e Solana."
+  },
+  {
+   "id": "decrypt",
+   "nome": "Decrypt",
+   "url": "https://decrypt.co/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Verificato attivo (~2 post/giorno principali); copertura chiara su Solana, memecoin, policy USA e Web3."
+  },
+  {
+   "id": "protos",
+   "nome": "Protos",
+   "url": "https://protos.com/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "10-30 minuti",
+   "asset_ricerca": "BTC, BGB, stablecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~3-5 post/giorno; giornalismo investigativo e critico su Tether, exchange, hack e truffe."
+  },
+  {
+   "id": "dl-news",
+   "nome": "DL News",
+   "url": "https://www.dlnews.com/arc/outboundfeeds/rss/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "Ore (feed lento)",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Buoni approfondimenti su DeFi e regolazione (CLARITY Act, Russia, UE); il feed RSS aggiorna meno di una volta a settimana."
+  },
+  {
+   "id": "cryptoslate",
+   "nome": "CryptoSlate",
+   "url": "https://cryptoslate.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Verificato attivo; disponibili anche sotto-feed macro/feed/ e regulation/feed/."
+  },
+  {
+   "id": "bitcoin-magazine",
+   "nome": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "10-30 minuti",
+   "asset_ricerca": "BTC",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Verificato attivo; focalizzato su Bitcoin, policy USA e adozione (taglio editoriale pro-Bitcoin)."
+  },
+  {
+   "id": "investinglive-cryptocurrency",
+   "nome": "investingLive - Cryptocurrency",
+   "url": "https://investinglive.com/feed/cryptocurrency",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Collega in tempo reale shock macro/Fed e movimenti su BTC, ETH e SOL."
+  },
+  {
+   "id": "cointelegraph-main",
+   "nome": "Cointelegraph - Main",
+   "url": "https://cointelegraph.com/rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "BTC, memecoin, BGB",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "~106 post/sett.; utile per velocita, ma include rumore speculativo: incrociare sempre le breaking news con fonti primarie."
+  },
+  {
+   "id": "investing-com-cryptocurrency",
+   "nome": "Investing.com - Cryptocurrency",
+   "url": "https://www.investing.com/rss/news_301.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Generale",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Flusso rapido su Bitcoin, ETF e macro crypto."
+  },
+  {
+   "id": "globenewswire-press-releases",
+   "nome": "GlobeNewswire - Press Releases",
+   "url": "https://www.globenewswire.com/RssFeed/subjectcode/72-Press%20Releases/feedTitle/GlobeNewswire%20-%20Press%20Releases",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Exchange / BGB",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio PR)",
+   "asset_ricerca": "BGB, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~59/giorno; Bitget distribuisce qui comunicati ufficiali; filtrare obbligatoriamente per Bitget, BGB, ETF, Bitcoin."
+  },
+  {
+   "id": "coinbase-global-sec-edgar-atom",
+   "nome": "Coinbase Global - SEC EDGAR (Atom)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679788&type=&dateb=&owner=include&count=40&output=atom",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Exchange",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al deposito SEC)",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Unico feed ufficiale attivo per atti societari critici di Coinbase (8-K, trimestrali); il vecchio blog Medium blog.coinbase.com/feed non risponde."
+  },
+  {
+   "id": "cointelegraph-hacks",
+   "nome": "Cointelegraph - Hacks",
+   "url": "https://cointelegraph.com/rss/tag/hacks",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Sicurezza",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-15 minuti",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Sotto-feed verticale verificato attivo dedicato esclusivamente a exploit e furti crypto."
+  },
+  {
+   "id": "rekt-news",
+   "nome": "Rekt News",
+   "url": "https://rekt.news/rss/feed.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Sicurezza",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "Ore (post-mortem)",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Verificato attivo; riferimento per analisi tecniche di hack DeFi, bridge ed exchange."
+  },
+  {
+   "id": "web3-is-going-just-great",
+   "nome": "Web3 is Going Just Great",
+   "url": "https://web3isgoinggreat.com/feed.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Sicurezza",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "Ore / 1 giorno",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~2/sett.; documenta con rigore grandi violazioni (es. Binance nov 2026), exploit e chiusure di protocolli."
+  },
+  {
+   "id": "trail-of-bits-blog",
+   "nome": "Trail of Bits Blog",
+   "url": "https://blog.trailofbits.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Sicurezza",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "Giorni (analisi tecniche)",
+   "asset_ricerca": "BTC, BGB, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~1/sett.; avvisi critici su firme crittografiche, MPC e vulnerabilita sistemiche post-hack."
+  },
+  {
+   "id": "solana-forum-latest",
+   "nome": "Solana Forum - Latest",
+   "url": "https://forum.solana.com/latest.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Solana / Memecoin",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo",
+   "asset_ricerca": "BONK, PUMP, SOL",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Discussioni tecniche, fix di congestione e aggiornamenti validatori Solana."
+  },
+  {
+   "id": "ethereum-foundation-blog",
+   "nome": "Ethereum Foundation Blog",
+   "url": "https://blog.ethereum.org/feed.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Crypto - Ethereum / PEPE",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "PEPE, ETH, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Annunci ufficiali su upgrade della rete Ethereum, infrastruttura su cui gira PEPE ERC-20."
+  },
+  {
+   "id": "eia-press-releases",
+   "nome": "EIA - Press Releases",
+   "url": "https://www.eia.gov/rss/press_rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati stampa ufficiali della U.S. Energy Information Administration."
+  },
+  {
+   "id": "eia-whats-new",
+   "nome": "EIA - What's New",
+   "url": "https://www.eia.gov/about/new/wntest3.php",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (mer 10:30 EST)",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Verificato attivo; intercetta i report settimanali sulle scorte (WPSR) e lo STEO (il vecchio week_in_petroleum_rss.xml e fermo)."
+  },
+  {
+   "id": "eia-today-in-energy",
+   "nome": "EIA - Today in Energy",
+   "url": "https://www.eia.gov/rss/todayinenergy.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Giornaliero (analisi)",
+   "asset_ricerca": "petrolio, gas, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Analisi brevi e dati ufficiali su offerta, raffinerie, GNL e strozzature logistiche."
+  },
+  {
+   "id": "oilprice-com-main",
+   "nome": "Oilprice.com - Main",
+   "url": "https://oilprice.com/rss/main",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-20 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~18 post/giorno; veloce su Stretto di Hormuz, OPEC+, scorte USA, diesel e geopolitica energetica."
+  },
+  {
+   "id": "rigzone-latest-news",
+   "nome": "Rigzone - Latest News",
+   "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "15-45 minuti",
+   "asset_ricerca": "petrolio, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~4 post/giorno; focus su Aramco, output OPEC, incidenti marittimi e raffinerie."
+  },
+  {
+   "id": "wto-latest-news",
+   "nome": "WTO - Latest News",
+   "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "dollaro, euro, yuan, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Dispute sui dazi, commercio globale e decisioni dei panel OMC."
+  },
+  {
+   "id": "u-s-federal-register-all-documents",
+   "nome": "U.S. Federal Register - All Documents",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (alla pubblicazione)",
+   "asset_ricerca": "dollaro, oro, petrolio, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~69 atti/giorno; rimpiazza il ritirato ofac.xml per sanzioni, dazi USTR/Commerce e regole SEC/CFTC; filtrabile per singola agenzia."
+  },
+  {
+   "id": "white-house-presidential-actions",
+   "nome": "White House - Presidential Actions",
+   "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (minuti)",
+   "asset_ricerca": "dollaro, oro, petrolio, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Ordini esecutivi, proclami su dazi, sanzioni e nomine federali (~4/sett.)."
+  },
+  {
+   "id": "u-s-dept-of-defense-pentagono",
+   "nome": "U.S. Dept. of Defense (Pentagono)",
+   "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?max=10&ContentType=1&Site=945",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Minuti / ore",
+   "asset_ricerca": "oro, petrolio, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Operazioni militari USA, alleanze e sicurezza marittima; disponibile anche war.gov/news/rss_releases2.xml."
+  },
+  {
+   "id": "consiglio-dellunione-europea-press",
+   "nome": "Consiglio dell'Unione Europea - Press",
+   "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, oro, petrolio, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Pacchetti di sanzioni UE (Russia/Iran), vertici dei capi di Stato e misure commerciali."
+  },
+  {
+   "id": "uk-ofsi-financial-sanctions-atom",
+   "nome": "UK OFSI - Financial Sanctions (Atom)",
+   "url": "https://www.gov.uk/search/all.atom?organisations%5B%5D=office-of-financial-sanctions-implementation",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Materie prime e geopolitica",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "sterlina, oro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Sanzioni finanziarie britanniche e misure su flotte o entita energetiche."
+  },
+  {
+   "id": "associated-press-via-flipboard",
+   "nome": "Associated Press (via Flipboard)",
+   "url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Stati Uniti",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "dollaro, oro, BTC, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Feed ufficiale AP su Flipboard (l'URL diretto apnews.com/index.rss e bloccato)."
+  },
+  {
+   "id": "cnbc-top-news",
+   "nome": "CNBC - Top News",
+   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Stati Uniti",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "dollaro, oro, BTC, memecoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Rapidissima su Wall Street, dichiarazioni Fed/Tesoro e dati USA; disponibile anche id=10001147 (Business)."
+  },
+  {
+   "id": "wall-street-journal-us-business",
+   "nome": "Wall Street Journal - US Business",
+   "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Stati Uniti",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Nuovo dominio Dow Jones attivo; titoli e sommari gratuiti, forte su anticipazioni di politica economica USA."
+  },
+  {
+   "id": "axios",
+   "nome": "Axios",
+   "url": "https://api.axios.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Stati Uniti",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Articoli completi nel feed RSS; velocissimo su Casa Bianca, Congresso, dazi e legislazione crypto."
+  },
+  {
+   "id": "white-house-news",
+   "nome": "White House - News",
+   "url": "https://www.whitehouse.gov/news/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Stati Uniti",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo / minuti",
+   "asset_ricerca": "dollaro, oro, petrolio, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunica ufficialmente dichiarazioni presidenziali e provvedimenti; il vecchio /feed/ e inattivo."
+  },
+  {
+   "id": "south-china-morning-post-china",
+   "nome": "South China Morning Post - China",
+   "url": "https://www.scmp.com/rss/4/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Cina",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "yuan, oro, dollaro, petrolio, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Paywall morbido sul sito, titoli/sommari gratis; copertura rapidissima su Pechino, dazi e relazioni USA-Cina."
+  },
+  {
+   "id": "south-china-morning-post-economy",
+   "nome": "South China Morning Post - Economy",
+   "url": "https://www.scmp.com/rss/318421/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Cina",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "yuan, oro, petrolio, dollaro",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Paywall morbido; focus dedicato a stimoli fiscali, PBoC, settore immobiliare e dati macro cinesi."
+  },
+  {
+   "id": "cgtn-business",
+   "nome": "CGTN - Business",
+   "url": "https://www.cgtn.com/subscribe/rss/section/business.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Cina",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "yuan, oro, petrolio",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Media statale cinese verificato attivo; utile per leggere subito la linea ufficiale di Pechino (considerare il bias governativo). Esiste anche china.xml."
+  },
+  {
+   "id": "asia-times",
+   "nome": "Asia Times",
+   "url": "https://asiatimes.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Cina",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "15-60 minuti",
+   "asset_ricerca": "yuan, oro, dollaro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Verificato su Feeder; analisi tempestive su macro Cina, valute asiatiche, chip e geopolitica."
+  },
+  {
+   "id": "kyodo-news",
+   "nome": "Kyodo News+",
+   "url": "https://english.kyodonews.net/rss/kyodonews-fzone.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Giappone",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "yen, dollaro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~29 post/giorno; agenzia primaria giapponese, pubblica flash BREAKING NEWS su BoJ, governo e geopolitica asiatica."
+  },
+  {
+   "id": "nikkei-asia",
+   "nome": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Giappone",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "yen, yuan, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "~26 post/giorno; riferimento assoluto su BoJ, economia giapponese e supply chain asiatica (titoli/sommari gratis)."
+  },
+  {
+   "id": "the-japan-times",
+   "nome": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Giappone",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "yen, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "~42 post/giorno; paywall parziale sul sito, molto rapido su discorsi membri BoJ, debolezza dello yen e politica fiscale di Tokyo."
+  },
+  {
+   "id": "ministero-finanze-giappone-mof",
+   "nome": "Ministero Finanze Giappone (MoF)",
+   "url": "https://www.mof.go.jp/news.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Giappone",
+   "tipo": "ufficiale",
+   "lingua": "JP",
+   "velocita": "Istantaneo (secondi)",
+   "asset_ricerca": "yen, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte ufficiale per interventi valutari su USD/JPY e riserve FX; filtrare tramite parole chiave giapponesi."
+  },
+  {
+   "id": "nhk-news-jp",
+   "nome": "NHK News (JP)",
+   "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Giappone",
+   "tipo": "agenzia",
+   "lingua": "JP",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "yen, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Servizio pubblico giapponese; spesso anticipa i media in inglese su crisi politiche, terremoti o mosse BoJ/MoF."
+  },
+  {
+   "id": "destatis-statistica-germania",
+   "nome": "Destatis (Statistica Germania)",
+   "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Eurozona e Germania",
+   "tipo": "ufficiale",
+   "lingua": "DE",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Pubblica inflazione flash e PIL della Germania prima del dato aggregato Eurostat."
+  },
+  {
+   "id": "deutsche-bundesbank-speeches",
+   "nome": "Deutsche Bundesbank - Speeches",
+   "url": "https://www.bundesbank.de/service/rss/en/633296/feed.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Eurozona e Germania",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Discorsi dei banchieri centrali tedeschi (~3/sett.), decisivi per gli equilibri falchi/colombe in BCE."
+  },
+  {
+   "id": "handelsblatt-top-themen",
+   "nome": "Handelsblatt - Top-Themen",
+   "url": "https://www.handelsblatt.com/contentexport/feed/top-themen/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Eurozona e Germania",
+   "tipo": "sito specializzato",
+   "lingua": "DE",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "euro, dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Principale quotidiano economico tedesco; rapido su industria, energia e fisco di Berlino (titoli/sommari gratis)."
+  },
+  {
+   "id": "politico-europe",
+   "nome": "POLITICO Europe",
+   "url": "https://www.politico.eu/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Eurozona e Germania",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "euro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~23 post/giorno con articoli completi; leader su Bruxelles, dazi UE, successione BCE e crisi politiche. Esiste anche /section/economics/feed/."
+  },
+  {
+   "id": "ansa-economia",
+   "nome": "ANSA - Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Eurozona e Germania",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Agenzia italiana verificata attiva; rapidissima su Eurozona, spread e BCE. Alternative verificate: DW Business (rss.dw.com/xml/rss-en-bus), EURACTIV (euractiv.com/feed/) e Il Sole 24 Ore (ilsole24ore.com/rss/finanza.xml)."
+  },
+  {
+   "id": "financial-times-home",
+   "nome": "Financial Times - Home",
+   "url": "https://www.ft.com/rss/home",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Regno Unito",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "sterlina, euro, oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "Riferimento della City su BoE, Gilt, finanza globale e materie prime (titoli e brevi sommari gratuiti)."
+  },
+  {
+   "id": "hm-treasury-gov-uk-atom",
+   "nome": "HM Treasury (GOV.UK Atom)",
+   "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-treasury",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Regno Unito",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "sterlina, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati ufficiali del Tesoro britannico su budget, debito e regolazione finanziaria (~6/sett.)."
+  },
+  {
+   "id": "bbc-news-business",
+   "nome": "BBC News - Business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Regno Unito",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "sterlina, euro, oro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Veloce, affidabile e completamente gratuita su economia UK e macro globale."
+  },
+  {
+   "id": "sky-news-home",
+   "nome": "Sky News - Home",
+   "url": "https://feeds.skynews.com/feeds/rss/home.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Regno Unito",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "sterlina, oro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Breaking news molto rapide su governo UK, mercato energetico ed emergenze."
+  },
+  {
+   "id": "news-service-bund-governo-svizzero",
+   "nome": "News Service Bund (Governo Svizzero)",
+   "url": "https://www.newsd.admin.ch/newsd/feeds/rss?lang=de&org-nr=1&offer-nr=308",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Svizzera",
+   "tipo": "ufficiale",
+   "lingua": "DE",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "franco svizzero, euro, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~8 comunicati/giorno ufficiali del Consiglio Federale su sanzioni, accordi UE/USA, fiscalita e crypto."
+  },
+  {
+   "id": "srf-news-svizzera",
+   "nome": "SRF News (Svizzera)",
+   "url": "https://www.srf.ch/news/bnf/rss/1926",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Svizzera",
+   "tipo": "agenzia",
+   "lingua": "DE",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "franco svizzero, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Servizio pubblico radiotelevisivo svizzero verificato su Feeder (disponibile anche .../rss/1890; verificare nel lettore quale ID corrisponda a Economia rispetto a Svizzera/Estero)."
+  },
+  {
+   "id": "swi-swissinfo-ch-top-news",
+   "nome": "SWI swissinfo.ch - Top News",
+   "url": "https://cdn.prod.swi-services.ch/rss/fre/rssxml/top-news/rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Svizzera",
+   "tipo": "agenzia",
+   "lingua": "FR",
+   "velocita": "5-20 minuti",
+   "asset_ricerca": "franco svizzero, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Servizio internazionale SRG SSR verificato attivo in francese (~3/giorno); feed equivalenti in EN/IT da verificare."
+  },
+  {
+   "id": "banca-centrale-di-russia-cbr",
+   "nome": "Banca Centrale di Russia (CBR)",
+   "url": "http://www.cbr.ru/rss/RssPress",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Russia",
+   "tipo": "ufficiale",
+   "lingua": "RU",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "rublo, petrolio, oro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Comunicati ufficiali CBR su tassi, controlli sui capitali e scambi crypto regolamentati in Russia."
+  },
+  {
+   "id": "tass",
+   "nome": "TASS",
+   "url": "https://tass.com/rss/v2.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Russia",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "petrolio, gas, oro, dollaro",
+   "affidabilita": "bassa",
+   "paywall": "no",
+   "note": "~152 lanci/giorno; agenzia statale soggetta a propaganda, ma canale immediato per dichiarazioni di Putin, Peskov, Lavrov e OPEC+ Russia. Filtrare rigorosamente e verificare altrove."
+  },
+  {
+   "id": "the-moscow-times",
+   "nome": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/rss/news",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Russia",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "petrolio, gas, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~48 post/giorno; testata indipendente, ottima su economia russa, sanzioni, export energetici e guerra."
+  },
+  {
+   "id": "meduza-en",
+   "nome": "Meduza (EN)",
+   "url": "https://meduza.io/rss/en/all",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Russia",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "10-30 minuti",
+   "asset_ricerca": "petrolio, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Testata indipendente in esilio; verifica preziosa per bilanciare TASS."
+  },
+  {
+   "id": "the-kyiv-independent",
+   "nome": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/news-archive/rss/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Russia",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-15 minuti",
+   "asset_ricerca": "petrolio, gas, oro, euro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~23 post/giorno; fondamentale per attacchi a raffinerie, gasdotti ed escalation militari che muovono energia e oro."
+  },
+  {
+   "id": "al-jazeera-english",
+   "nome": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "agenzia",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro, BTC",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Molto veloce su Golfo, Iran, Gaza, Yemen/Houthi e rotte marittime; tenere presente l'angolazione editoriale qatariota."
+  },
+  {
+   "id": "the-times-of-israel",
+   "nome": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "1-5 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "~34 post/giorno; tra le fonti piu rapide su operazioni militari IDF, Iran e negoziati regionali."
+  },
+  {
+   "id": "al-monitor",
+   "nome": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "5-20 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "si",
+   "note": "~28 post/giorno; paywall parziale sul sito, eccellente copertura diplomatica su USA-Iran, Arabia Saudita, Iraq e Mar Rosso."
+  },
+  {
+   "id": "iran-international-en",
+   "nome": "Iran International (EN)",
+   "url": "https://www.iranintl.com/en/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "~9 post/giorno in EN (~47 in persiano /feed); focus stretto su IRGC, Stretto di Hormuz e negoziati Teheran-Washington."
+  },
+  {
+   "id": "middle-east-eye",
+   "nome": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "gemini"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "~48 post/giorno con articoli completi; rilancia rapidamente attacchi a petroliere, infrastrutture saudite e dichiarazioni Houthi. Alternative verificate: jpost.com/rss/rssfeedsmiddleeastnews.aspx e en.irna.ir/rss."
+  },
+  {
+   "id": "fed-tutti-i-comunicati",
+   "nome": "Fed - tutti i comunicati",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "dollaro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Contiene anche comunicati bancari poco utili"
+  },
+  {
+   "id": "bce-pubblicazioni",
+   "nome": "BCE - pubblicazioni",
+   "url": "https://www.ecb.europa.eu/rss/pub.html",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "ore",
+   "asset_ricerca": "euro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Lento"
+  },
+  {
+   "id": "bns-comunicati",
+   "nome": "BNS - Comunicati",
+   "url": "https://www.snb.ch/public/rss/en/pressrel",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "franco",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "bns-annunci-ad-hoc",
+   "nome": "BNS - Annunci ad hoc",
+   "url": "https://www.snb.ch/public/rss/en/adhoc",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "franco",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "fxstreet-crypto",
+   "nome": "FXStreet - crypto",
+   "url": "https://www.fxstreet.com/rss/crypto",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto",
+   "tipo": "sito specializzato",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, altcoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "sky-news-business",
+   "nome": "Sky News - Business",
+   "url": "https://feeds.skynews.com/feeds/rss/business.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro/Forex",
+   "tipo": "media",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "sterlina, generale",
+   "affidabilita": "media-alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "sky-news-world",
+   "nome": "Sky News - World",
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica",
+   "tipo": "media",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio",
+   "affidabilita": "media-alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "cftc-enforcement",
+   "nome": "CFTC - enforcement",
+   "url": "https://www.cftc.gov/RSS/RSSENF/rssenf.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Regolatori",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "exchange, BTC",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "coinbase-status",
+   "nome": "Coinbase - Status",
+   "url": "https://status.coinbase.com/history.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Exchange",
+   "tipo": "exchange",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "BTC, reti",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Guasti e problemi di rete"
+  },
+  {
+   "id": "coinbase-exchange-status",
+   "nome": "Coinbase Exchange - Status",
+   "url": "https://status.exchange.coinbase.com/history.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Exchange",
+   "tipo": "exchange",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "altcoin",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Sospensioni di trading e delisting"
+  },
+  {
+   "id": "opec-notizie",
+   "nome": "OPEC - notizie",
+   "url": "https://www.opec.org/opec_web/en/news.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Petrolio",
+   "tipo": "ufficiale",
+   "lingua": "EN",
+   "velocita": "istantanea",
+   "asset_ricerca": "petrolio, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Claude: da verificare. Gemini: vecchio feed fermo"
+  },
+  {
+   "id": "reuters-business-via-google-news",
+   "nome": "Reuters Business (via Google News)",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com/business+when:1h&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro/Forex",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, dollaro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": "Reuters non ha piu RSS dal 2020"
+  },
+  {
+   "id": "reuters-oro-via-google-news",
+   "nome": "Reuters oro (via Google News)",
+   "url": "https://news.google.com/rss/search?q=gold+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro/Forex",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "oro",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "reuters-materie-prime-via-google-news",
+   "nome": "Reuters materie prime (via Google News)",
+   "url": "https://news.google.com/rss/search?q=(OPEC+OR+oil+OR+sanctions)+site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Materie prime",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "petrolio, oro, dollaro",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "reuters-usa-via-google-news",
+   "nome": "Reuters USA (via Google News)",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "USA",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "tutti",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "banca-popolare-cinese-via-google-news",
+   "nome": "Banca Popolare Cinese (via Google News)",
+   "url": "https://news.google.com/rss/search?q=PBOC+OR+%22loan+prime+rate%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Cina",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "yuan, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "La PBoC non ha RSS ufficiale in inglese"
+  },
+  {
+   "id": "reuters-cina-via-google-news",
+   "nome": "Reuters Cina (via Google News)",
+   "url": "https://news.google.com/rss/search?q=China+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Cina",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio, dazi",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "banca-del-giappone-e-yen-via-google-news",
+   "nome": "Banca del Giappone e yen (via Google News)",
+   "url": "https://news.google.com/rss/search?q=%22Bank+of+Japan%22+OR+Ueda+OR+%22yen+intervention%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Giappone",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "yen",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": ""
+  },
+  {
+   "id": "reuters-russia-e-sanzioni-via-google-news",
+   "nome": "Reuters Russia e sanzioni (via Google News)",
+   "url": "https://news.google.com/rss/search?q=Russia+sanctions+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Russia",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "petrolio, oro",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "reuters-medio-oriente-via-google-news",
+   "nome": "Reuters Medio Oriente (via Google News)",
+   "url": "https://news.google.com/rss/search?q=(Iran+OR+Israel+OR+Saudi)+site:reuters.com+when:1h&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Medio Oriente",
+   "tipo": "agenzia indiretta",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "petrolio, oro",
+   "affidabilita": "alta",
+   "paywall": "parziale",
+   "note": ""
+  },
+  {
+   "id": "memecoin-pump-fun-bonk-pepe-via-google-news",
+   "nome": "Memecoin pump.fun BONK PEPE (via Google News)",
+   "url": "https://news.google.com/rss/search?q=%22pump.fun%22+OR+BONK+OR+PEPE+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Memecoin",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "PEPE, BONK, PUMP",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Molto rumore: tenere solo testate serie"
+  },
+  {
+   "id": "bitget-e-bgb-via-google-news",
+   "nome": "Bitget e BGB (via Google News)",
+   "url": "https://news.google.com/rss/search?q=Bitget+OR+BGB+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Bitget",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "BGB",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Bitget non ha RSS pubblico: lo consigliano entrambe le ricerche"
+  },
+  {
+   "id": "kitco-oro-via-google-news",
+   "nome": "Kitco oro (via Google News)",
+   "url": "https://news.google.com/rss/search?q=site:kitco.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Oro/Forex",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Il feed di Kitco non funziona piu"
+  },
+  {
+   "id": "balene-e-movimenti-on-chain-via-google-news",
+   "nome": "Balene e movimenti on-chain (via Google News)",
+   "url": "https://news.google.com/rss/search?q=Lookonchain+OR+Arkham+OR+%22Whale+Alert%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude",
+    "gemini"
+   ],
+   "area_ricerca": "Memecoin",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Whale Alert e Lookonchain non hanno RSS"
+  },
+  {
+   "id": "intelligenza-artificiale-via-google-news-italian",
+   "nome": "Intelligenza artificiale (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=%22intelligenza+artificiale%22+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "piano"
+   ],
+   "area_ricerca": "IA",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Aggiunta dal piano"
+  },
+  {
+   "id": "intelligenza-artificiale-via-google-news-inglese",
+   "nome": "Intelligenza artificiale (via Google News, inglese)",
+   "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+%22Google+Gemini%22+OR+Nvidia)+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "stato": "da_provare",
+   "trovata_da": [
+    "piano"
+   ],
+   "area_ricerca": "IA",
+   "tipo": "aggregatore",
+   "lingua": "EN",
+   "velocita": "minuti",
+   "asset_ricerca": "",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Aggiunta dal piano"
+  },
+  {
+   "id": "il-sole-24-ore-finanza",
+   "nome": "Il Sole 24 Ore - Finanza",
+   "url": "https://www.ilsole24ore.com/rss/finanza.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "piano"
+   ],
+   "area_ricerca": "Italia",
+   "tipo": "quotidiano",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Aggiunta dal piano"
+  }
+ ],
+ "paesi": {
+  "IT": {
+   "nome": "Italia",
+   "bandiera": "🇮🇹",
+   "fonti": [
+    "ansa-economia",
+    "il-sole-24-ore-finanza"
+   ],
+   "google": {
+    "hl": "it",
+    "gl": "IT",
+    "ceid": "IT:it"
+   },
+   "gdelt": "italy"
+  },
+  "US": {
+   "nome": "Stati Uniti",
+   "bandiera": "🇺🇸",
+   "fonti": [
+    "associated-press-via-flipboard",
+    "cnbc-top-news",
+    "wall-street-journal-us-business",
+    "axios",
+    "white-house-news",
+    "federal-reserve-monetary-policy",
+    "federal-reserve-speeches-testimony",
+    "u-s-bls-employment-situation-nfp",
+    "u-s-bls-cpi-inflazione-usa",
+    "u-s-bea-gdp-pce-inflation",
+    "u-s-census-bureau-press-releases",
+    "sec-press-releases",
+    "reuters-usa-via-google-news"
+   ],
+   "google": {
+    "hl": "en-US",
+    "gl": "US",
+    "ceid": "US:en"
+   },
+   "gdelt": "unitedstates"
+  },
+  "CN": {
+   "nome": "Cina",
+   "bandiera": "🇨🇳",
+   "fonti": [
+    "south-china-morning-post-china",
+    "south-china-morning-post-economy",
+    "cgtn-business",
+    "asia-times",
+    "peoples-bank-of-china-pboc",
+    "banca-popolare-cinese-via-google-news",
+    "reuters-cina-via-google-news"
+   ],
+   "google": {
+    "hl": "zh-CN",
+    "gl": "CN",
+    "ceid": "CN:zh-Hans"
+   },
+   "gdelt": "china"
+  },
+  "JP": {
+   "nome": "Giappone",
+   "bandiera": "🇯🇵",
+   "fonti": [
+    "kyodo-news",
+    "nikkei-asia",
+    "the-japan-times",
+    "ministero-finanze-giappone-mof",
+    "nhk-news-jp",
+    "bank-of-japan-whats-new-en",
+    "banca-del-giappone-e-yen-via-google-news"
+   ],
+   "google": {
+    "hl": "ja",
+    "gl": "JP",
+    "ceid": "JP:ja"
+   },
+   "gdelt": "japan"
+  },
+  "GB": {
+   "nome": "Regno Unito",
+   "bandiera": "🇬🇧",
+   "fonti": [
+    "financial-times-home",
+    "hm-treasury-gov-uk-atom",
+    "bbc-news-business",
+    "sky-news-home",
+    "bank-of-england-news-mpc",
+    "uk-ons-via-gov-uk-atom",
+    "uk-ofsi-financial-sanctions-atom"
+   ],
+   "google": {
+    "hl": "en-GB",
+    "gl": "GB",
+    "ceid": "GB:en"
+   },
+   "gdelt": "unitedkingdom"
+  },
+  "DE": {
+   "nome": "Germania",
+   "bandiera": "🇩🇪",
+   "fonti": [
+    "destatis-statistica-germania",
+    "deutsche-bundesbank-speeches",
+    "handelsblatt-top-themen"
+   ],
+   "google": {
+    "hl": "de",
+    "gl": "DE",
+    "ceid": "DE:de"
+   },
+   "gdelt": "germany"
+  },
+  "FR": {
+   "nome": "Francia",
+   "bandiera": "🇫🇷",
+   "fonti": [],
+   "google": {
+    "hl": "fr",
+    "gl": "FR",
+    "ceid": "FR:fr"
+   },
+   "gdelt": "france"
+  },
+  "ES": {
+   "nome": "Spagna",
+   "bandiera": "🇪🇸",
+   "fonti": [],
+   "google": {
+    "hl": "es",
+    "gl": "ES",
+    "ceid": "ES:es"
+   },
+   "gdelt": "spain"
+  },
+  "CH": {
+   "nome": "Svizzera",
+   "bandiera": "🇨🇭",
+   "fonti": [
+    "news-service-bund-governo-svizzero",
+    "srf-news-svizzera",
+    "swi-swissinfo-ch-top-news",
+    "swiss-national-bank-monetary-policy",
+    "bns-annunci-ad-hoc"
+   ],
+   "google": {
+    "hl": "de",
+    "gl": "CH",
+    "ceid": "CH:de"
+   },
+   "gdelt": "switzerland"
+  },
+  "EU": {
+   "nome": "Unione Europea",
+   "bandiera": "🇪🇺",
+   "fonti": [
+    "bce-press-releases-speeches",
+    "bce-statistical-press-releases",
+    "eurostat-news-releases",
+    "consiglio-dellunione-europea-press",
+    "politico-europe",
+    "esma-news-mica-ue",
+    "eba-news-mica-stablecoin-ue"
+   ]
+  },
+  "RU": {
+   "nome": "Russia",
+   "bandiera": "🇷🇺",
+   "fonti": [
+    "banca-centrale-di-russia-cbr",
+    "tass",
+    "the-moscow-times",
+    "meduza-en",
+    "reuters-russia-e-sanzioni-via-google-news"
+   ],
+   "google": {
+    "hl": "ru",
+    "gl": "RU",
+    "ceid": "RU:ru"
+   },
+   "gdelt": "russia"
+  },
+  "UA": {
+   "nome": "Ucraina",
+   "bandiera": "🇺🇦",
+   "fonti": [
+    "the-kyiv-independent"
+   ],
+   "google": {
+    "hl": "uk",
+    "gl": "UA",
+    "ceid": "UA:uk"
+   },
+   "gdelt": "ukraine"
+  },
+  "MO": {
+   "nome": "Medio Oriente",
+   "bandiera": "🕌",
+   "fonti": [
+    "al-jazeera-english",
+    "the-times-of-israel",
+    "al-monitor",
+    "iran-international-en",
+    "middle-east-eye",
+    "reuters-medio-oriente-via-google-news"
+   ]
+  },
+  "IL": {
+   "nome": "Israele",
+   "bandiera": "🇮🇱",
+   "fonti": [
+    "the-times-of-israel"
+   ],
+   "google": {
+    "hl": "he",
+    "gl": "IL",
+    "ceid": "IL:he"
+   },
+   "gdelt": "israel"
+  },
+  "IR": {
+   "nome": "Iran",
+   "bandiera": "🇮🇷",
+   "fonti": [
+    "iran-international-en"
+   ],
+   "gdelt": "iran"
+  },
+  "SA": {
+   "nome": "Arabia Saudita",
+   "bandiera": "🇸🇦",
+   "fonti": [],
+   "google": {
+    "hl": "ar",
+    "gl": "SA",
+    "ceid": "SA:ar"
+   },
+   "gdelt": "saudiarabia"
+  },
+  "AE": {
+   "nome": "Emirati Arabi Uniti",
+   "bandiera": "🇦🇪",
+   "fonti": [],
+   "google": {
+    "hl": "ar",
+    "gl": "AE",
+    "ceid": "AE:ar"
+   },
+   "gdelt": "unitedarabemirates"
+  },
+  "TR": {
+   "nome": "Turchia",
+   "bandiera": "🇹🇷",
+   "fonti": [],
+   "google": {
+    "hl": "tr",
+    "gl": "TR",
+    "ceid": "TR:tr"
+   },
+   "gdelt": "turkey"
+  },
+  "IN": {
+   "nome": "India",
+   "bandiera": "🇮🇳",
+   "fonti": [],
+   "google": {
+    "hl": "en-IN",
+    "gl": "IN",
+    "ceid": "IN:en"
+   },
+   "gdelt": "india"
+  },
+  "KR": {
+   "nome": "Corea del Sud",
+   "bandiera": "🇰🇷",
+   "fonti": [],
+   "google": {
+    "hl": "ko",
+    "gl": "KR",
+    "ceid": "KR:ko"
+   },
+   "gdelt": "southkorea"
+  },
+  "TW": {
+   "nome": "Taiwan",
+   "bandiera": "🇹🇼",
+   "fonti": [],
+   "google": {
+    "hl": "zh-TW",
+    "gl": "TW",
+    "ceid": "TW:zh-Hant"
+   },
+   "gdelt": "taiwan"
+  },
+  "HK": {
+   "nome": "Hong Kong",
+   "bandiera": "🇭🇰",
+   "fonti": [],
+   "google": {
+    "hl": "zh-HK",
+    "gl": "HK",
+    "ceid": "HK:zh-Hant"
+   },
+   "gdelt": "hongkong"
+  },
+  "SG": {
+   "nome": "Singapore",
+   "bandiera": "🇸🇬",
+   "fonti": [],
+   "google": {
+    "hl": "en-SG",
+    "gl": "SG",
+    "ceid": "SG:en"
+   },
+   "gdelt": "singapore"
+  },
+  "AU": {
+   "nome": "Australia",
+   "bandiera": "🇦🇺",
+   "fonti": [],
+   "google": {
+    "hl": "en-AU",
+    "gl": "AU",
+    "ceid": "AU:en"
+   },
+   "gdelt": "australia"
+  },
+  "CA": {
+   "nome": "Canada",
+   "bandiera": "🇨🇦",
+   "fonti": [],
+   "google": {
+    "hl": "en-CA",
+    "gl": "CA",
+    "ceid": "CA:en"
+   },
+   "gdelt": "canada"
+  },
+  "MX": {
+   "nome": "Messico",
+   "bandiera": "🇲🇽",
+   "fonti": [],
+   "google": {
+    "hl": "es-419",
+    "gl": "MX",
+    "ceid": "MX:es-419"
+   },
+   "gdelt": "mexico"
+  },
+  "BR": {
+   "nome": "Brasile",
+   "bandiera": "🇧🇷",
+   "fonti": [],
+   "google": {
+    "hl": "pt-BR",
+    "gl": "BR",
+    "ceid": "BR:pt-419"
+   },
+   "gdelt": "brazil"
+  },
+  "AR": {
+   "nome": "Argentina",
+   "bandiera": "🇦🇷",
+   "fonti": [],
+   "google": {
+    "hl": "es-419",
+    "gl": "AR",
+    "ceid": "AR:es-419"
+   },
+   "gdelt": "argentina"
+  },
+  "ZA": {
+   "nome": "Sudafrica",
+   "bandiera": "🇿🇦",
+   "fonti": [],
+   "google": {
+    "hl": "en-ZA",
+    "gl": "ZA",
+    "ceid": "ZA:en"
+   },
+   "gdelt": "southafrica"
+  },
+  "NG": {
+   "nome": "Nigeria",
+   "bandiera": "🇳🇬",
+   "fonti": [],
+   "google": {
+    "hl": "en-NG",
+    "gl": "NG",
+    "ceid": "NG:en"
+   },
+   "gdelt": "nigeria"
+  },
+  "EG": {
+   "nome": "Egitto",
+   "bandiera": "🇪🇬",
+   "fonti": [],
+   "google": {
+    "hl": "ar",
+    "gl": "EG",
+    "ceid": "EG:ar"
+   },
+   "gdelt": "egypt"
+  },
+  "NL": {
+   "nome": "Paesi Bassi",
+   "bandiera": "🇳🇱",
+   "fonti": [],
+   "google": {
+    "hl": "nl",
+    "gl": "NL",
+    "ceid": "NL:nl"
+   },
+   "gdelt": "netherlands"
+  },
+  "BE": {
+   "nome": "Belgio",
+   "bandiera": "🇧🇪",
+   "fonti": [],
+   "google": {
+    "hl": "fr",
+    "gl": "BE",
+    "ceid": "BE:fr"
+   },
+   "gdelt": "belgium"
+  },
+  "AT": {
+   "nome": "Austria",
+   "bandiera": "🇦🇹",
+   "fonti": [],
+   "google": {
+    "hl": "de",
+    "gl": "AT",
+    "ceid": "AT:de"
+   },
+   "gdelt": "austria"
+  },
+  "PL": {
+   "nome": "Polonia",
+   "bandiera": "🇵🇱",
+   "fonti": [],
+   "google": {
+    "hl": "pl",
+    "gl": "PL",
+    "ceid": "PL:pl"
+   },
+   "gdelt": "poland"
+  },
+  "PT": {
+   "nome": "Portogallo",
+   "bandiera": "🇵🇹",
+   "fonti": [],
+   "google": {
+    "hl": "pt-PT",
+    "gl": "PT",
+    "ceid": "PT:pt-150"
+   },
+   "gdelt": "portugal"
+  },
+  "GR": {
+   "nome": "Grecia",
+   "bandiera": "🇬🇷",
+   "fonti": [],
+   "google": {
+    "hl": "el",
+    "gl": "GR",
+    "ceid": "GR:el"
+   },
+   "gdelt": "greece"
+  },
+  "SE": {
+   "nome": "Svezia",
+   "bandiera": "🇸🇪",
+   "fonti": [],
+   "google": {
+    "hl": "sv",
+    "gl": "SE",
+    "ceid": "SE:sv"
+   },
+   "gdelt": "sweden"
+  },
+  "NO": {
+   "nome": "Norvegia",
+   "bandiera": "🇳🇴",
+   "fonti": [],
+   "google": {
+    "hl": "no",
+    "gl": "NO",
+    "ceid": "NO:no"
+   },
+   "gdelt": "norway"
+  },
+  "ID": {
+   "nome": "Indonesia",
+   "bandiera": "🇮🇩",
+   "fonti": [],
+   "google": {
+    "hl": "id",
+    "gl": "ID",
+    "ceid": "ID:id"
+   },
+   "gdelt": "indonesia"
+  },
+  "VN": {
+   "nome": "Vietnam",
+   "bandiera": "🇻🇳",
+   "fonti": [],
+   "google": {
+    "hl": "vi",
+    "gl": "VN",
+    "ceid": "VN:vi"
+   },
+   "gdelt": "vietnam"
+  },
+  "TH": {
+   "nome": "Thailandia",
+   "bandiera": "🇹🇭",
+   "fonti": [],
+   "google": {
+    "hl": "th",
+    "gl": "TH",
+    "ceid": "TH:th"
+   },
+   "gdelt": "thailand"
+  },
+  "PH": {
+   "nome": "Filippine",
+   "bandiera": "🇵🇭",
+   "fonti": [],
+   "google": {
+    "hl": "en-PH",
+    "gl": "PH",
+    "ceid": "PH:en"
+   },
+   "gdelt": "philippines"
+  },
+  "KP": {
+   "nome": "Corea del Nord",
+   "bandiera": "🇰🇵",
+   "fonti": [],
+   "gdelt": "northkorea"
+  },
+  "VE": {
+   "nome": "Venezuela",
+   "bandiera": "🇻🇪",
+   "fonti": [],
+   "google": {
+    "hl": "es-419",
+    "gl": "VE",
+    "ceid": "VE:es-419"
+   },
+   "gdelt": "venezuela"
+  }
+ },
+ "categorie": {
+  "banche-centrali": {
+   "nome": "Banche centrali e dati",
+   "icona": "🏦",
+   "fonti": [
+    "federal-reserve-monetary-policy",
+    "federal-reserve-speeches-testimony",
+    "bce-press-releases-speeches",
+    "bce-statistical-press-releases",
+    "bank-of-japan-whats-new-en",
+    "bank-of-japan-whats-new-jp",
+    "bank-of-england-news-mpc",
+    "bank-of-england-speeches",
+    "swiss-national-bank-monetary-policy",
+    "swiss-national-bank-all-news",
+    "peoples-bank-of-china-pboc",
+    "bis-central-bankers-speeches",
+    "u-s-bls-principal-economic-indicators",
+    "u-s-bls-cpi-inflazione-usa",
+    "u-s-bls-employment-situation-nfp",
+    "u-s-bls-ppi",
+    "u-s-bls-jolts",
+    "u-s-bea-gdp-pce-inflation",
+    "u-s-census-bureau-press-releases",
+    "eurostat-news-releases",
+    "uk-ons-via-gov-uk-atom",
+    "fed-tutti-i-comunicati",
+    "bce-pubblicazioni",
+    "bns-comunicati",
+    "bns-annunci-ad-hoc"
+   ]
+  },
+  "oro-forex": {
+   "nome": "Oro e forex",
+   "icona": "🥇",
+   "fonti": [
+    "investinglive-ex-forexlive-all-breaking",
+    "investinglive-central-banks",
+    "fxstreet-latest-news",
+    "bloomberg-markets",
+    "wall-street-journal-markets",
+    "marketwatch-top-stories",
+    "investing-com-forex-news",
+    "investing-com-commodities-futures",
+    "mining-com",
+    "myfxbook-streaming-forex-news",
+    "sky-news-business",
+    "reuters-business-via-google-news",
+    "reuters-oro-via-google-news",
+    "kitco-oro-via-google-news"
+   ]
+  },
+  "crypto": {
+   "nome": "Crypto",
+   "icona": "₿",
+   "fonti": [
+    "sec-press-releases",
+    "sec-edgar-nuovi-filing-s-1-atom",
+    "cftc-press-releases",
+    "esma-news-mica-ue",
+    "eba-news-mica-stablecoin-ue",
+    "the-block",
+    "coindesk",
+    "wu-blockchain-substack",
+    "decrypt",
+    "protos",
+    "dl-news",
+    "cryptoslate",
+    "bitcoin-magazine",
+    "investinglive-cryptocurrency",
+    "cointelegraph-main",
+    "investing-com-cryptocurrency",
+    "fxstreet-crypto",
+    "cftc-enforcement"
+   ]
+  },
+  "sicurezza-crypto": {
+   "nome": "Hack e sicurezza crypto",
+   "icona": "🛡️",
+   "fonti": [
+    "cointelegraph-hacks",
+    "rekt-news",
+    "web3-is-going-just-great",
+    "trail-of-bits-blog"
+   ]
+  },
+  "memecoin": {
+   "nome": "Memecoin e Solana",
+   "icona": "🐸",
+   "fonti": [
+    "solana-forum-latest",
+    "ethereum-foundation-blog",
+    "memecoin-pump-fun-bonk-pepe-via-google-news",
+    "balene-e-movimenti-on-chain-via-google-news"
+   ]
+  },
+  "bitget": {
+   "nome": "Bitget e exchange",
+   "icona": "🏛️",
+   "fonti": [
+    "globenewswire-press-releases",
+    "coinbase-global-sec-edgar-atom",
+    "coinbase-status",
+    "coinbase-exchange-status",
+    "bitget-e-bgb-via-google-news"
+   ]
+  },
+  "materie-prime": {
+   "nome": "Petrolio e materie prime",
+   "icona": "🛢️",
+   "fonti": [
+    "eia-press-releases",
+    "eia-whats-new",
+    "eia-today-in-energy",
+    "oilprice-com-main",
+    "rigzone-latest-news",
+    "opec-notizie",
+    "reuters-materie-prime-via-google-news"
+   ]
+  },
+  "geopolitica": {
+   "nome": "Geopolitica, sanzioni e dazi",
+   "icona": "🌍",
+   "fonti": [
+    "wto-latest-news",
+    "u-s-federal-register-all-documents",
+    "white-house-presidential-actions",
+    "u-s-dept-of-defense-pentagono",
+    "consiglio-dellunione-europea-press",
+    "uk-ofsi-financial-sanctions-atom",
+    "sky-news-world"
+   ]
+  },
+  "ia": {
+   "nome": "Intelligenza artificiale",
+   "icona": "🤖",
+   "fonti": [
+    "intelligenza-artificiale-via-google-news-italian",
+    "intelligenza-artificiale-via-google-news-inglese"
+   ]
+  }
+ },
+ "fonti_senza_feed": [
+  {
+   "nome": "Myfxbook Economic Calendar",
+   "area": "Banche centrali e dati",
+   "note": "Endpoint storico bloccato alla verifica diretta; preferire FairEconomy XML.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Kitco News",
+   "area": "Oro e Forex",
+   "note": "Endpoint kitconewsfeedextended inaccessibile in verifica remota (probabile blocco anti-bot); testare dal proprio IP o via Google News RSS.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "World Gold Council / LBMA",
+   "area": "Oro e Forex",
+   "note": "Nessun RSS nativo pubblico verificato; i report su riserve auree ed ETF vengono ripresi subito da MINING.COM e Investing.com.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "The Defiant / Unchained Crypto",
+   "area": "Crypto - Generale",
+   "note": "URL storici (thedefiant.io/feed/, unchainedcrypto.com/feed/) citati in directory ma senza verifica di stato live recente; testare localmente.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Bitget Announcements / Morph Blog",
+   "area": "Crypto - Exchange / BGB",
+   "note": "Nessun RSS nativo esposto su bitget.com o blog.morph.network; monitorare tramite GlobeNewswire + Google News RSS (Bitget OR BGB OR Morph).",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Binance Announcements / Coinbase Blog",
+   "area": "Crypto - Exchange",
+   "note": "Binance annunci protetto da Cloudflare/403 (RSS Binance News riservato a partner); Coinbase Blog RSS non risponde. Usare Google News RSS + The Block/CoinDesk.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "SlowMist / Immunefi / Chainalysis",
+   "area": "Crypto - Sicurezza",
+   "note": "URL storici (slowmist.medium.com/feed, medium.com/feed/immunefi, chainalysis.com/feed/) presenti in directory ma non confermati live a fine 2026; testare localmente.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Whale Alert / Lookonchain / Arkham",
+   "area": "Crypto - Whales",
+   "note": "Nessun RSS nativo gratuito (piani premium per API/alert); intercettare i movimenti principali via CoinDesk, The Block e Google News RSS (Lookonchain OR Arkham).",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Solana Status / SolanaFloor / Helius",
+   "area": "Crypto - Solana",
+   "note": "status.solana.com/history.atom inaccessibile alla verifica diretta; SolanaFloor non ha RSS XML nativo.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "OPEC / IEA / U.S. OFAC / USTR / ISW",
+   "area": "Materie prime e geopolitica",
+   "note": "OPEC pressreleases.rss fermo dal 2022, OFAC ofac.xml ritirato, IEA blocca con 403 e mette l'OMR a pagamento per 3 mesi, ISW bridge inattivo. Usare Federal Register + Oilprice + Reuters via Google News RSS.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Xinhua / Global Times / Caixin / HKFP",
+   "area": "Paesi - Cina",
+   "note": "Xinhua, Global Times e Caixin non offrono RSS XML nativi aperti (Feeder li genera via scraping web); Caixin ha paywall. Per HKFP testare localmente hongkongfp.com/feed/ o usare Google News RSS.",
+   "trovata_da": [
+    "gemini"
+   ]
+  },
+  {
+   "nome": "Neue Zurcher Zeitung (NZZ)",
+   "area": "Paesi - Svizzera",
+   "note": "Gli URL nzz.ch/wirtschaft.rss e nzz.ch/recent.rss risultano bloccati in verifica remota; testare dal proprio IP.",
+   "trovata_da": [
+    "gemini"
+   ]
+  }
+ ]
+}

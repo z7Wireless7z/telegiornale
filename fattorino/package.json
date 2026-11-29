@@ -1,0 +1,12 @@
+{
+  "name": "telegiornale-fattorino",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prova-locale": "wrangler dev",
+    "carica": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.69.0"
+  }
+}

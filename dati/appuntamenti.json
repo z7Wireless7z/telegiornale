@@ -1,0 +1,623 @@
+{
+ "spiegazione": "Appuntamenti fissi che muovono i mercati. Orari in ora italiana. settimanale: 1=lunedi ... 7=domenica. mensile: giorno del mese.",
+ "aggiornato": "2026-11-29",
+ "eventi": [
+  {
+   "id": "fomc",
+   "nome": "Fed: decisione sui tassi (FOMC)",
+   "categoria": "Banche centrali",
+   "ora": "20:00 (conferenza 20:30)",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC",
+    "MEMECOIN",
+    "BGB"
+   ],
+   "date": [
+    {
+     "data": "2026-12-09",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-01-27",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-03-17",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-04-28",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-06-09",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-07-28",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-09-15",
+     "certezza": "provvisoria"
+    },
+    {
+     "data": "2027-11-17",
+     "certezza": "provvisoria"
+    }
+   ],
+   "fonte": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Le date 2027 sono provvisorie per regola della Fed. Ottobre 2027: riunione solo di strategia, senza decisione."
+  },
+  {
+   "id": "verbali-fomc",
+   "nome": "Fed: verbali FOMC",
+   "categoria": "Banche centrali",
+   "ora": "20:00",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-30",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.federalreserve.gov",
+   "note": "Escono 3 settimane dopo ogni riunione."
+  },
+  {
+   "id": "bce",
+   "nome": "BCE: decisione sui tassi",
+   "categoria": "Banche centrali",
+   "ora": "14:15 (conferenza 14:45)",
+   "asset": [
+    "EUR",
+    "USD",
+    "ORO"
+   ],
+   "date": [
+    {
+     "data": "2026-12-17",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-02-04",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-03-18",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-04-29",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-06-10",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-07-22",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-09-09",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-10-28",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-12-16",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.ecb.europa.eu",
+   "note": ""
+  },
+  {
+   "id": "boj",
+   "nome": "Banca del Giappone: decisione sui tassi",
+   "categoria": "Banche centrali",
+   "ora": "di solito tra le 3:30 e le 4:30 di notte",
+   "asset": [
+    "JPY",
+    "USD",
+    "ORO",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-18",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-01-22",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-03-18",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-04-28",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-06-11",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-07-22",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-09-22",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-10-29",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-12-17",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.boj.or.jp",
+   "note": "Orario non fisso."
+  },
+  {
+   "id": "boe",
+   "nome": "Banca d'Inghilterra: decisione sui tassi",
+   "categoria": "Banche centrali",
+   "ora": "13:00",
+   "asset": [
+    "EUR",
+    "ORO"
+   ],
+   "date": [
+    {
+     "data": "2026-12-17",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-02-04",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-03-18",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-04-29",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-06-17",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-07-29",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-09-16",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-11-04",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-12-16",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.bankofengland.co.uk",
+   "note": "17 dicembre 2026: data data per certa da Gemini, da verificare per Claude."
+  },
+  {
+   "id": "bns",
+   "nome": "Banca Nazionale Svizzera: decisione",
+   "categoria": "Banche centrali",
+   "ora": "9:30 (conferenza 10:00)",
+   "asset": [
+    "EUR",
+    "ORO"
+   ],
+   "date": [
+    {
+     "data": "2026-12-10",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2027-03-18",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-06-24",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-09-23",
+     "certezza": "confermata"
+    },
+    {
+     "data": "2027-12-16",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.snb.ch",
+   "note": ""
+  },
+  {
+   "id": "lpr",
+   "nome": "Cina: tasso LPR della Banca Popolare",
+   "categoria": "Banche centrali",
+   "ora": "2:00 di notte (3:00 con ora legale)",
+   "asset": [
+    "ORO",
+    "BTC"
+   ],
+   "mensile": 20,
+   "date": [
+    {
+     "data": "2026-12-21",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.pbc.gov.cn",
+   "note": "Il 20 di ogni mese, spostato al primo giorno lavorativo se festivo."
+  },
+  {
+   "id": "nfp",
+   "nome": "USA: dati sul lavoro (NFP)",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC",
+    "MEMECOIN"
+   ],
+   "date": [
+    {
+     "data": "2026-12-04",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.bls.gov",
+   "note": "Di solito il primo venerdi del mese."
+  },
+  {
+   "id": "cpi",
+   "nome": "USA: inflazione (CPI)",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC",
+    "MEMECOIN"
+   ],
+   "date": [
+    {
+     "data": "2026-12-10",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.bls.gov",
+   "note": "Verso meta mese."
+  },
+  {
+   "id": "ppi",
+   "nome": "USA: prezzi alla produzione (PPI)",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC"
+   ],
+   "date": [],
+   "fonte": "https://www.bls.gov",
+   "note": "Verso meta mese, data esatta da verificare."
+  },
+  {
+   "id": "pce",
+   "nome": "USA: inflazione PCE",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC",
+    "MEMECOIN"
+   ],
+   "date": [
+    {
+     "data": "2026-12-23",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.bea.gov",
+   "note": "E l indicatore di inflazione preferito dalla Fed."
+  },
+  {
+   "id": "pil-usa",
+   "nome": "USA: PIL (terza stima T3)",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-23",
+     "certezza": "confermata"
+    }
+   ],
+   "fonte": "https://www.bea.gov/news/schedule",
+   "note": ""
+  },
+  {
+   "id": "retail",
+   "nome": "USA: vendite al dettaglio",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "USD",
+    "ORO",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-16",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.census.gov",
+   "note": ""
+  },
+  {
+   "id": "ism",
+   "nome": "USA: indici ISM",
+   "categoria": "Dati USA",
+   "ora": "16:00",
+   "asset": [
+    "USD",
+    "ORO",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-01",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2026-12-03",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.ismworld.org",
+   "note": "1 e 3 giorno lavorativo del mese."
+  },
+  {
+   "id": "jolts",
+   "nome": "USA: offerte di lavoro (JOLTS)",
+   "categoria": "Dati USA",
+   "ora": "16:00",
+   "asset": [
+    "USD",
+    "ORO",
+    "BTC"
+   ],
+   "date": [
+    {
+     "data": "2026-12-01",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.bls.gov",
+   "note": ""
+  },
+  {
+   "id": "claims",
+   "nome": "USA: sussidi di disoccupazione",
+   "categoria": "Dati USA",
+   "ora": "14:30",
+   "asset": [
+    "USD",
+    "ORO",
+    "BTC"
+   ],
+   "settimanale": 4,
+   "date": [],
+   "fonte": "https://www.dol.gov",
+   "note": "Ogni giovedi."
+  },
+  {
+   "id": "hicp",
+   "nome": "Eurozona: inflazione (HICP)",
+   "categoria": "Dati Europa",
+   "ora": "11:00",
+   "asset": [
+    "EUR",
+    "USD",
+    "ORO"
+   ],
+   "date": [
+    {
+     "data": "2026-12-01",
+     "certezza": "da_verificare"
+    },
+    {
+     "data": "2026-12-17",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://ec.europa.eu/eurostat",
+   "note": "Prima la stima flash, poi il dato finale."
+  },
+  {
+   "id": "eia",
+   "nome": "USA: scorte di petrolio (EIA)",
+   "categoria": "Materie prime",
+   "ora": "16:30",
+   "asset": [
+    "ORO",
+    "USD"
+   ],
+   "settimanale": 3,
+   "date": [],
+   "fonte": "https://ir.eia.gov",
+   "note": "Ogni mercoledi (giovedi se festivo USA)."
+  },
+  {
+   "id": "api",
+   "nome": "USA: stime scorte petrolio (API)",
+   "categoria": "Materie prime",
+   "ora": "22:30",
+   "asset": [
+    "ORO"
+   ],
+   "settimanale": 2,
+   "date": [],
+   "fonte": "https://www.api.org",
+   "note": "Ogni martedi."
+  },
+  {
+   "id": "opec",
+   "nome": "OPEC: rapporto mensile e riunioni OPEC+",
+   "categoria": "Materie prime",
+   "ora": "variabile",
+   "asset": [
+    "ORO",
+    "USD"
+   ],
+   "date": [],
+   "fonte": "https://www.opec.org",
+   "note": "Rapporto nella seconda settimana del mese. Date OPEC+ da verificare."
+  },
+  {
+   "id": "iea",
+   "nome": "IEA: rapporto sul mercato del petrolio",
+   "categoria": "Materie prime",
+   "ora": "10:00",
+   "asset": [
+    "ORO"
+   ],
+   "date": [
+    {
+     "data": "2026-12-11",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.iea.org",
+   "note": ""
+  },
+  {
+   "id": "cot",
+   "nome": "CFTC: posizioni dei trader (COT)",
+   "categoria": "Posizionamento",
+   "ora": "21:30",
+   "asset": [
+    "ORO",
+    "USD",
+    "BTC"
+   ],
+   "settimanale": 5,
+   "date": [
+    {
+     "data": "2026-11-30",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.cftc.gov",
+   "note": "Di norma il venerdi. Il 30 novembre 2026 esce di lunedi per il Thanksgiving. Possibile passaggio a due report a settimana."
+  },
+  {
+   "id": "deribit",
+   "nome": "Scadenza opzioni BTC (Deribit)",
+   "categoria": "Crypto derivati",
+   "ora": "9:00",
+   "asset": [
+    "BTC",
+    "MEMECOIN",
+    "BGB"
+   ],
+   "date": [
+    {
+     "data": "2026-12-25",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.deribit.com",
+   "note": "Ultimo venerdi del mese; a dicembre e la scadenza trimestrale, la piu grossa."
+  },
+  {
+   "id": "cme",
+   "nome": "Scadenza futures BTC (CME)",
+   "categoria": "Crypto derivati",
+   "ora": "22:00",
+   "asset": [
+    "BTC",
+    "MEMECOIN"
+   ],
+   "date": [
+    {
+     "data": "2026-12-24",
+     "certezza": "da_verificare"
+    }
+   ],
+   "fonte": "https://www.cmegroup.com",
+   "note": "Ultimo venerdi del mese, anticipata se festivo."
+  },
+  {
+   "id": "bitget-por",
+   "nome": "Bitget: prova delle riserve (PoR)",
+   "categoria": "Exchange",
+   "ora": "variabile",
+   "asset": [
+    "BGB",
+    "BTC"
+   ],
+   "date": [],
+   "fonte": "https://www.bitget.com",
+   "note": "Mensile, data variabile."
+  },
+  {
+   "id": "bgb-burn",
+   "nome": "BGB: bruciatura trimestrale e sblocchi",
+   "categoria": "Exchange",
+   "ora": "variabile",
+   "asset": [
+    "BGB"
+   ],
+   "date": [],
+   "fonte": "https://www.bitget.com",
+   "note": "Prossima bruciatura attesa a gennaio 2027 (da verificare)."
+  },
+  {
+   "id": "pump-unlock",
+   "nome": "PUMP: sblocchi mensili di token",
+   "categoria": "Memecoin",
+   "ora": "variabile",
+   "asset": [
+    "MEMECOIN"
+   ],
+   "date": [],
+   "fonte": "https://pump.fun",
+   "note": "Ciclo mensile, controllare i tracker on-chain."
+  }
+ ]
+}
