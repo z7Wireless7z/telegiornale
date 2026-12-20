@@ -2516,7 +2516,7 @@
   {
    "id": "fed-dollaro-via-google-news-italiano",
    "nome": "Fed e dollaro (via Google News, italiano)",
-   "url": "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+Powell+OR+Warsh+OR+%22cambio+euro+dollaro%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "url": "https://news.google.com/rss/search?q=(%22tassi+della+Fed%22+OR+%22tassi+Fed%22+OR+%22cambio+euro+dollaro%22+OR+%22dollaro+americano%22+OR+%22Banca+centrale+americana%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
    "stato": "da_provare",
    "trovata_da": [
     "claude"
@@ -2528,9 +2528,9 @@
    "asset_ricerca": "dollaro, oro",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "note": "Ricerca italiana. Solo parole italiane: con \"Federal Reserve\" Bing dava articoli inglesi",
    "riserva": {
-    "cerca": "\"Federal Reserve\" OR \"cambio euro dollaro\"",
+    "cerca": "\"tassi della Fed\" OR \"cambio euro dollaro\" OR \"dollaro americano\"",
     "lingua": "it",
     "paese": "IT"
    }
