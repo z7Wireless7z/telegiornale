@@ -309,7 +309,7 @@ export default {
 
     try {
       if (parti.length === 0) {
-        return rispondi({ messaggio: 'Fattorino del Telegiornale personale: funziona.', indirizzi: ['/elenco', '/paese/IT', '/categoria/crypto', '/agenda', '/calendario'] }, 60);
+        return rispondi({ messaggio: 'Fattorino del Telegiornale personale: funziona. Si aggiorna da solo da GitHub.', indirizzi: ['/elenco', '/paese/IT', '/categoria/crypto', '/agenda', '/calendario'] }, 60);
       }
       if (parti[0] === 'elenco') {
         return rispondi({
