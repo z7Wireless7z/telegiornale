@@ -4,7 +4,7 @@ App personale di notizie per Simone, pensata soprattutto per il trading (oro XAU
 
 ## Regole fisse
 - Tutto quello che vede Simone (app, messaggi, spiegazioni) è **in italiano**. Spiegazioni semplici, con esempi concreti.
-- **Niente intelligenza artificiale** dentro l'app e **niente API a pagamento**: solo feed RSS/Atom gratuiti, Google News RSS e GDELT.
+- **Niente intelligenza artificiale** dentro l'app e **niente API a pagamento**: solo feed RSS/Atom gratuiti, Google News RSS, GDELT e Bing News RSS (riserva: Google e GDELT di solito rifiutano Cloudflare; campo `riserva` in fonti.json).
 - Le notizie si scaricano **solo su richiesta**: quando Simone apre un paese/categoria o quando ha la stellina (Home). Nessun lavoro automatico in sottofondo.
 - Mostrare solo titolo e link, mai il testo intero degli articoli (uso personale).
 

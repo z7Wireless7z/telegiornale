@@ -1,0 +1,35 @@
+# Quando cambiano i file del fattorino o i dati sul ramo main, ricarica il fattorino su Cloudflare.
+# Le chiavi stanno nei Secrets del repository, mai qui dentro.
+name: Carica il fattorino su Cloudflare
+
+on:
+  push:
+    branches: [main]
+    paths: ['fattorino/**', 'dati/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: carica-fattorino
+
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: fattorino
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Installa wrangler
+        run: npm ci
+      - name: Carica su Cloudflare
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
