@@ -161,7 +161,8 @@ async function scaricaFeed(fonte, env) {
     return await scaricaUno(fonte, env, ATTESA_CON_RISERVA_MS);
   } catch (e) {
     const b = fonte.riserva;
-    const url = `https://www.bing.com/news/search?q=${encodeURIComponent(b.cerca)}&format=rss&setlang=${b.lingua}&cc=${b.paese}&qft=interval%3d%227%22`;
+    const mercato = b.lingua.includes('-') ? b.lingua : `${b.lingua}-${b.paese}`; // es. it-IT: senza, Bing tende a dare notizie in inglese
+    const url = `https://www.bing.com/news/search?q=${encodeURIComponent(b.cerca)}&format=rss&setlang=${b.lingua}&cc=${b.paese}&mkt=${mercato}&qft=interval%3d%227%22`;
     try {
       return await scaricaUno({ ...fonte, nome: 'Bing News', url }, env, ATTESA_MASSIMA_MS);
     } catch (e2) {

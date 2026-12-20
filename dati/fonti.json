@@ -2387,7 +2387,7 @@
   {
    "id": "criptovalute-via-google-news-italiano",
    "nome": "Criptovalute (via Google News, italiano)",
-   "url": "https://news.google.com/rss/search?q=(Bitcoin+OR+criptovalute+OR+%22mercato+crypto%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "url": "https://news.google.com/rss/search?q=(criptovalute+OR+%22prezzo+del+Bitcoin%22+OR+%22mercato+cripto%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
    "stato": "da_provare",
    "trovata_da": [
     "claude"
@@ -2401,7 +2401,7 @@
    "paywall": "no",
    "note": "Ricerca italiana aggiunta il 20/12/2026",
    "riserva": {
-    "cerca": "Bitcoin OR criptovalute",
+    "cerca": "criptovalute OR \"prezzo del Bitcoin\"",
     "lingua": "it",
     "paese": "IT"
    }
@@ -2516,7 +2516,7 @@
   {
    "id": "fed-dollaro-via-google-news-italiano",
    "nome": "Fed e dollaro (via Google News, italiano)",
-   "url": "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+Fed+OR+dollaro+OR+Powell+OR+Warsh)+(tassi+OR+inflazione+OR+cambio)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "url": "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+Powell+OR+Warsh+OR+%22cambio+euro+dollaro%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
    "stato": "da_provare",
    "trovata_da": [
     "claude"
@@ -2530,7 +2530,7 @@
    "paywall": "no",
    "note": "Ricerca italiana aggiunta il 20/12/2026",
    "riserva": {
-    "cerca": "Fed tassi OR dollaro",
+    "cerca": "\"Federal Reserve\" OR \"cambio euro dollaro\"",
     "lingua": "it",
     "paese": "IT"
    }
@@ -2754,7 +2754,7 @@
    "paywall": "no",
    "note": "Ricerca italiana aggiunta il 20/12/2026",
    "riserva": {
-    "cerca": "hack crypto OR \"attacco hacker\" criptovalute",
+    "cerca": "\"attacco hacker\" criptovalute OR \"furto di criptovalute\"",
     "lingua": "it",
     "paese": "IT"
    }
@@ -2776,7 +2776,7 @@
    "paywall": "no",
    "note": "Ricerca italiana aggiunta il 20/12/2026",
    "riserva": {
-    "cerca": "memecoin OR Solana crypto",
+    "cerca": "memecoin OR \"meme coin\" criptovalute",
     "lingua": "it",
     "paese": "IT"
    }
@@ -3647,7 +3647,6 @@
     "money-it",
     "wall-street-italia",
     "il-sole-24-ore-finanza",
-    "ansa-economia",
     "teleborsa-economia",
     "oro-via-google-news-italiano",
     "fed-dollaro-via-google-news-italiano"
