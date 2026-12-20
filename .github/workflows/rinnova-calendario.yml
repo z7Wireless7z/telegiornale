@@ -1,0 +1,32 @@
+# Una volta a settimana (domenica) rinnova il calendario economico nell'archivio di Cloudflare.
+# E' l'unico lavoro automatico del progetto: Forex Factory rifiuta Cloudflare, quindi non si puo' fare su richiesta.
+name: Rinnova il calendario economico
+
+on:
+  schedule:
+    - cron: '17 15 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rinnova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Scarica il calendario
+        run: node strumenti/rinnova_calendario.mjs "$RUNNER_TEMP/calendario.json"
+      - name: Installa wrangler
+        working-directory: fattorino
+        run: npm ci
+      - name: Salva nell'archivio
+        working-directory: fattorino
+        run: npx wrangler kv key put calendario --path "$RUNNER_TEMP/calendario.json" --binding ARCHIVIO --remote
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
