@@ -2701,7 +2701,7 @@
   {
    "id": "geopolitica-via-google-news-italiano",
    "nome": "Dazi, sanzioni e guerre (via Google News, italiano)",
-   "url": "https://news.google.com/rss/search?q=(dazi+OR+sanzioni+OR+%22cessate+il+fuoco%22+OR+Hormuz+OR+Nato+OR+escalation)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "url": "https://news.google.com/rss/search?q=(dazi+OR+%22sanzioni+alla+Russia%22+OR+%22sanzioni+all%27Iran%22+OR+%22sanzioni+Ue%22+OR+%22sanzioni+Usa%22+OR+%22cessate+il+fuoco%22+OR+Hormuz+OR+Nato+OR+escalation)+when:1d&hl=it&gl=IT&ceid=IT:it",
    "stato": "da_provare",
    "trovata_da": [
     "claude"
@@ -2713,9 +2713,9 @@
    "asset_ricerca": "oro, petrolio, dollaro",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "note": "Ricerca italiana. \"sanzioni\" da sola pescava le multe comunali",
    "riserva": {
-    "cerca": "dazi OR sanzioni OR \"cessate il fuoco\"",
+    "cerca": "dazi OR \"sanzioni alla Russia\" OR \"cessate il fuoco\" OR Nato",
     "lingua": "it",
     "paese": "IT"
    }
