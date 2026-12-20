@@ -12,3 +12,9 @@ enabled = true
 # CONTATTO: la tua email, che la SEC (e qualche altro sito) chiede nello User-Agent.
 # Non sta in questo file perche' il repository e' pubblico: e' salvata come segreto su Cloudflare
 # con "npx wrangler secret put CONTATTO". Se manca, il fattorino usa un contatto di riserva.
+
+# Archivio gratuito di Cloudflare: tiene l'ultima copia buona del calendario economico.
+# L'id non e' una chiave segreta: da solo non da accesso a niente.
+[[kv_namespaces]]
+binding = "ARCHIVIO"
+id = "d3a3099060f94340be816eb60d31c9e9"

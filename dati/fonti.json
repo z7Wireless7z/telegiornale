@@ -597,7 +597,12 @@
    "asset_ricerca": "BTC, oro, memecoin",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser. | il sito cftc.gov blocca i programmi (errore 403): si passa da Google News"
+   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser. | il sito cftc.gov blocca i programmi (errore 403): si passa da Google News",
+   "riserva": {
+    "cerca": "CFTC",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "esma-news-mica-ue",
@@ -1952,7 +1957,12 @@
    "asset_ricerca": "petrolio, oro",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Claude: da verificare. Gemini: vecchio feed fermo | il sito opec.org blocca i programmi (errore 403): si passa da Google News"
+   "note": "Claude: da verificare. Gemini: vecchio feed fermo | il sito opec.org blocca i programmi (errore 403): si passa da Google News",
+   "riserva": {
+    "cerca": "OPEC",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-business-via-google-news",
@@ -1986,7 +1996,12 @@
    "asset_ricerca": "oro",
    "affidabilita": "alta",
    "paywall": "parziale",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "\"gold price\" OR \"gold prices\"",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-materie-prime-via-google-news",
@@ -2003,7 +2018,12 @@
    "asset_ricerca": "petrolio, oro, dollaro",
    "affidabilita": "alta",
    "paywall": "parziale",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "\"oil prices\" OR sanctions",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-usa-via-google-news",
@@ -2037,7 +2057,12 @@
    "asset_ricerca": "yuan, oro",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "La PBoC non ha RSS ufficiale in inglese"
+   "note": "La PBoC non ha RSS ufficiale in inglese",
+   "riserva": {
+    "cerca": "PBOC OR \"loan prime rate\"",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-cina-via-google-news",
@@ -2054,7 +2079,12 @@
    "asset_ricerca": "oro, petrolio, dazi",
    "affidabilita": "alta",
    "paywall": "parziale",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "China economy",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "banca-del-giappone-e-yen-via-google-news",
@@ -2071,7 +2101,12 @@
    "asset_ricerca": "yen",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "\"Bank of Japan\" OR \"yen intervention\"",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-russia-e-sanzioni-via-google-news",
@@ -2088,7 +2123,12 @@
    "asset_ricerca": "petrolio, oro",
    "affidabilita": "alta",
    "paywall": "parziale",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "Russia sanctions",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "reuters-medio-oriente-via-google-news",
@@ -2105,7 +2145,12 @@
    "asset_ricerca": "petrolio, oro",
    "affidabilita": "alta",
    "paywall": "parziale",
-   "note": ""
+   "note": "",
+   "riserva": {
+    "cerca": "Iran OR Israel OR Saudi",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "memecoin-pump-fun-bonk-pepe-via-google-news",
@@ -2122,7 +2167,12 @@
    "asset_ricerca": "PEPE, BONK, PUMP",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Molto rumore: tenere solo testate serie | PEPE e BONK da soli pescavano hotel e altro: si chiede anche una parola crypto"
+   "note": "Molto rumore: tenere solo testate serie | PEPE e BONK da soli pescavano hotel e altro: si chiede anche una parola crypto",
+   "riserva": {
+    "cerca": "(\"pump.fun\" OR BONK OR PEPE) (memecoin OR crypto OR token)",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "bitget-e-bgb-via-google-news",
@@ -2140,7 +2190,12 @@
    "asset_ricerca": "BGB",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Bitget non ha RSS pubblico: lo consigliano entrambe le ricerche | la sigla BGB da sola pescava la polizia di frontiera del Bangladesh (Border Guard Bangladesh)"
+   "note": "Bitget non ha RSS pubblico: lo consigliano entrambe le ricerche | la sigla BGB da sola pescava la polizia di frontiera del Bangladesh (Border Guard Bangladesh)",
+   "riserva": {
+    "cerca": "Bitget",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "kitco-oro-via-google-news",
@@ -2176,7 +2231,12 @@
    "asset_ricerca": "BTC, memecoin",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Whale Alert e Lookonchain non hanno RSS | Arkham da solo pescava il videogioco Batman Arkham"
+   "note": "Whale Alert e Lookonchain non hanno RSS | Arkham da solo pescava il videogioco Batman Arkham",
+   "riserva": {
+    "cerca": "Lookonchain OR \"Arkham Intelligence\" OR \"Whale Alert\"",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "intelligenza-artificiale-via-google-news-italian",
@@ -2193,7 +2253,12 @@
    "asset_ricerca": "",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Aggiunta dal piano"
+   "note": "Aggiunta dal piano",
+   "riserva": {
+    "cerca": "\"intelligenza artificiale\"",
+    "lingua": "it",
+    "paese": "IT"
+   }
   },
   {
    "id": "intelligenza-artificiale-via-google-news-inglese",
@@ -2210,7 +2275,12 @@
    "asset_ricerca": "",
    "affidabilita": "media",
    "paywall": "no",
-   "note": "Aggiunta dal piano"
+   "note": "Aggiunta dal piano",
+   "riserva": {
+    "cerca": "OpenAI OR Anthropic OR \"Google Gemini\" OR Nvidia",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   {
    "id": "il-sole-24-ore-finanza",
@@ -2243,7 +2313,12 @@
     "gl": "IT",
     "ceid": "IT:it"
    },
-   "gdelt": "italy"
+   "gdelt": "italy",
+   "riserva": {
+    "cerca": "Italia (economia OR politica OR governo)",
+    "lingua": "it",
+    "paese": "IT"
+   }
   },
   "US": {
    "nome": "Stati Uniti",
@@ -2268,7 +2343,12 @@
     "gl": "US",
     "ceid": "US:en"
    },
-   "gdelt": "unitedstates"
+   "gdelt": "unitedstates",
+   "riserva": {
+    "cerca": "US (economy OR politics OR government)",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "CN": {
    "nome": "Cina",
@@ -2287,7 +2367,12 @@
     "gl": "CN",
     "ceid": "CN:zh-Hans"
    },
-   "gdelt": "china"
+   "gdelt": "china",
+   "riserva": {
+    "cerca": "China",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "JP": {
    "nome": "Giappone",
@@ -2306,7 +2391,12 @@
     "gl": "JP",
     "ceid": "JP:ja"
    },
-   "gdelt": "japan"
+   "gdelt": "japan",
+   "riserva": {
+    "cerca": "日本 (経済 OR 政治 OR 政府)",
+    "lingua": "ja",
+    "paese": "JP"
+   }
   },
   "GB": {
    "nome": "Regno Unito",
@@ -2325,7 +2415,12 @@
     "gl": "GB",
     "ceid": "GB:en"
    },
-   "gdelt": "unitedkingdom"
+   "gdelt": "unitedkingdom",
+   "riserva": {
+    "cerca": "UK (economy OR politics OR government)",
+    "lingua": "en-GB",
+    "paese": "GB"
+   }
   },
   "DE": {
    "nome": "Germania",
@@ -2340,7 +2435,12 @@
     "gl": "DE",
     "ceid": "DE:de"
    },
-   "gdelt": "germany"
+   "gdelt": "germany",
+   "riserva": {
+    "cerca": "Deutschland (Wirtschaft OR Politik OR Regierung)",
+    "lingua": "de",
+    "paese": "DE"
+   }
   },
   "FR": {
    "nome": "Francia",
@@ -2351,7 +2451,12 @@
     "gl": "FR",
     "ceid": "FR:fr"
    },
-   "gdelt": "france"
+   "gdelt": "france",
+   "riserva": {
+    "cerca": "France (économie OR politique OR gouvernement)",
+    "lingua": "fr",
+    "paese": "FR"
+   }
   },
   "ES": {
    "nome": "Spagna",
@@ -2362,7 +2467,12 @@
     "gl": "ES",
     "ceid": "ES:es"
    },
-   "gdelt": "spain"
+   "gdelt": "spain",
+   "riserva": {
+    "cerca": "España (economía OR política OR gobierno)",
+    "lingua": "es",
+    "paese": "ES"
+   }
   },
   "CH": {
    "nome": "Svizzera",
@@ -2379,7 +2489,12 @@
     "gl": "CH",
     "ceid": "CH:de"
    },
-   "gdelt": "switzerland"
+   "gdelt": "switzerland",
+   "riserva": {
+    "cerca": "Schweiz (Wirtschaft OR Politik OR Bundesrat)",
+    "lingua": "de",
+    "paese": "CH"
+   }
   },
   "EU": {
    "nome": "Unione Europea",
@@ -2409,7 +2524,12 @@
     "gl": "RU",
     "ceid": "RU:ru"
    },
-   "gdelt": "russia"
+   "gdelt": "russia",
+   "riserva": {
+    "cerca": "Russia",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "UA": {
    "nome": "Ucraina",
@@ -2422,7 +2542,12 @@
     "gl": "UA",
     "ceid": "UA:uk"
    },
-   "gdelt": "ukraine"
+   "gdelt": "ukraine",
+   "riserva": {
+    "cerca": "Ukraine",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "MO": {
    "nome": "Medio Oriente",
@@ -2447,7 +2572,12 @@
     "gl": "IL",
     "ceid": "IL:he"
    },
-   "gdelt": "israel"
+   "gdelt": "israel",
+   "riserva": {
+    "cerca": "Israel",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "IR": {
    "nome": "Iran",
@@ -2455,7 +2585,12 @@
    "fonti": [
     "iran-international-en"
    ],
-   "gdelt": "iran"
+   "gdelt": "iran",
+   "riserva": {
+    "cerca": "Iran",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "SA": {
    "nome": "Arabia Saudita",
@@ -2466,7 +2601,12 @@
     "gl": "SA",
     "ceid": "SA:ar"
    },
-   "gdelt": "saudiarabia"
+   "gdelt": "saudiarabia",
+   "riserva": {
+    "cerca": "السعودية",
+    "lingua": "ar",
+    "paese": "SA"
+   }
   },
   "AE": {
    "nome": "Emirati Arabi Uniti",
@@ -2477,7 +2617,12 @@
     "gl": "AE",
     "ceid": "AE:ar"
    },
-   "gdelt": "unitedarabemirates"
+   "gdelt": "unitedarabemirates",
+   "riserva": {
+    "cerca": "الإمارات",
+    "lingua": "ar",
+    "paese": "AE"
+   }
   },
   "TR": {
    "nome": "Turchia",
@@ -2488,7 +2633,12 @@
     "gl": "TR",
     "ceid": "TR:tr"
    },
-   "gdelt": "turkey"
+   "gdelt": "turkey",
+   "riserva": {
+    "cerca": "Türkiye (ekonomi OR siyaset OR hükümet)",
+    "lingua": "tr",
+    "paese": "TR"
+   }
   },
   "IN": {
    "nome": "India",
@@ -2499,7 +2649,12 @@
     "gl": "IN",
     "ceid": "IN:en"
    },
-   "gdelt": "india"
+   "gdelt": "india",
+   "riserva": {
+    "cerca": "India (economy OR politics OR government)",
+    "lingua": "en-IN",
+    "paese": "IN"
+   }
   },
   "KR": {
    "nome": "Corea del Sud",
@@ -2510,7 +2665,12 @@
     "gl": "KR",
     "ceid": "KR:ko"
    },
-   "gdelt": "southkorea"
+   "gdelt": "southkorea",
+   "riserva": {
+    "cerca": "한국 (경제 OR 정치 OR 정부)",
+    "lingua": "ko",
+    "paese": "KR"
+   }
   },
   "TW": {
    "nome": "Taiwan",
@@ -2521,7 +2681,12 @@
     "gl": "TW",
     "ceid": "TW:zh-Hant"
    },
-   "gdelt": "taiwan"
+   "gdelt": "taiwan",
+   "riserva": {
+    "cerca": "台灣 (經濟 OR 政治 OR 政府)",
+    "lingua": "zh-TW",
+    "paese": "TW"
+   }
   },
   "HK": {
    "nome": "Hong Kong",
@@ -2532,7 +2697,12 @@
     "gl": "HK",
     "ceid": "HK:zh-Hant"
    },
-   "gdelt": "hongkong"
+   "gdelt": "hongkong",
+   "riserva": {
+    "cerca": "香港 (經濟 OR 政治 OR 政府)",
+    "lingua": "zh-HK",
+    "paese": "HK"
+   }
   },
   "SG": {
    "nome": "Singapore",
@@ -2543,7 +2713,12 @@
     "gl": "SG",
     "ceid": "SG:en"
    },
-   "gdelt": "singapore"
+   "gdelt": "singapore",
+   "riserva": {
+    "cerca": "Singapore (economy OR politics OR government)",
+    "lingua": "en-SG",
+    "paese": "SG"
+   }
   },
   "AU": {
    "nome": "Australia",
@@ -2554,7 +2729,12 @@
     "gl": "AU",
     "ceid": "AU:en"
    },
-   "gdelt": "australia"
+   "gdelt": "australia",
+   "riserva": {
+    "cerca": "Australia (economy OR politics OR government)",
+    "lingua": "en-AU",
+    "paese": "AU"
+   }
   },
   "CA": {
    "nome": "Canada",
@@ -2565,7 +2745,12 @@
     "gl": "CA",
     "ceid": "CA:en"
    },
-   "gdelt": "canada"
+   "gdelt": "canada",
+   "riserva": {
+    "cerca": "Canada (economy OR politics OR government)",
+    "lingua": "en-CA",
+    "paese": "CA"
+   }
   },
   "MX": {
    "nome": "Messico",
@@ -2576,7 +2761,12 @@
     "gl": "MX",
     "ceid": "MX:es-419"
    },
-   "gdelt": "mexico"
+   "gdelt": "mexico",
+   "riserva": {
+    "cerca": "México (economía OR política OR gobierno)",
+    "lingua": "es-419",
+    "paese": "MX"
+   }
   },
   "BR": {
    "nome": "Brasile",
@@ -2587,7 +2777,12 @@
     "gl": "BR",
     "ceid": "BR:pt-419"
    },
-   "gdelt": "brazil"
+   "gdelt": "brazil",
+   "riserva": {
+    "cerca": "Brasil (economia OR política OR governo)",
+    "lingua": "pt-BR",
+    "paese": "BR"
+   }
   },
   "AR": {
    "nome": "Argentina",
@@ -2598,7 +2793,12 @@
     "gl": "AR",
     "ceid": "AR:es-419"
    },
-   "gdelt": "argentina"
+   "gdelt": "argentina",
+   "riserva": {
+    "cerca": "Argentina (economía OR política OR gobierno)",
+    "lingua": "es-419",
+    "paese": "AR"
+   }
   },
   "ZA": {
    "nome": "Sudafrica",
@@ -2609,7 +2809,12 @@
     "gl": "ZA",
     "ceid": "ZA:en"
    },
-   "gdelt": "southafrica"
+   "gdelt": "southafrica",
+   "riserva": {
+    "cerca": "South Africa (economy OR politics OR government)",
+    "lingua": "en-ZA",
+    "paese": "ZA"
+   }
   },
   "NG": {
    "nome": "Nigeria",
@@ -2620,7 +2825,12 @@
     "gl": "NG",
     "ceid": "NG:en"
    },
-   "gdelt": "nigeria"
+   "gdelt": "nigeria",
+   "riserva": {
+    "cerca": "Nigeria (economy OR politics OR government)",
+    "lingua": "en-NG",
+    "paese": "NG"
+   }
   },
   "EG": {
    "nome": "Egitto",
@@ -2631,7 +2841,12 @@
     "gl": "EG",
     "ceid": "EG:ar"
    },
-   "gdelt": "egypt"
+   "gdelt": "egypt",
+   "riserva": {
+    "cerca": "Egypt",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "NL": {
    "nome": "Paesi Bassi",
@@ -2642,7 +2857,12 @@
     "gl": "NL",
     "ceid": "NL:nl"
    },
-   "gdelt": "netherlands"
+   "gdelt": "netherlands",
+   "riserva": {
+    "cerca": "Nederland (economie OR politiek OR kabinet)",
+    "lingua": "nl",
+    "paese": "NL"
+   }
   },
   "BE": {
    "nome": "Belgio",
@@ -2653,7 +2873,12 @@
     "gl": "BE",
     "ceid": "BE:fr"
    },
-   "gdelt": "belgium"
+   "gdelt": "belgium",
+   "riserva": {
+    "cerca": "Belgique (économie OR politique OR gouvernement)",
+    "lingua": "fr",
+    "paese": "BE"
+   }
   },
   "AT": {
    "nome": "Austria",
@@ -2664,7 +2889,12 @@
     "gl": "AT",
     "ceid": "AT:de"
    },
-   "gdelt": "austria"
+   "gdelt": "austria",
+   "riserva": {
+    "cerca": "Österreich",
+    "lingua": "de-DE",
+    "paese": "DE"
+   }
   },
   "PL": {
    "nome": "Polonia",
@@ -2675,7 +2905,12 @@
     "gl": "PL",
     "ceid": "PL:pl"
    },
-   "gdelt": "poland"
+   "gdelt": "poland",
+   "riserva": {
+    "cerca": "Polska (gospodarka OR polityka OR rząd)",
+    "lingua": "pl",
+    "paese": "PL"
+   }
   },
   "PT": {
    "nome": "Portogallo",
@@ -2686,7 +2921,12 @@
     "gl": "PT",
     "ceid": "PT:pt-150"
    },
-   "gdelt": "portugal"
+   "gdelt": "portugal",
+   "riserva": {
+    "cerca": "Portugal (economia OR política OR governo)",
+    "lingua": "pt-PT",
+    "paese": "PT"
+   }
   },
   "GR": {
    "nome": "Grecia",
@@ -2697,7 +2937,12 @@
     "gl": "GR",
     "ceid": "GR:el"
    },
-   "gdelt": "greece"
+   "gdelt": "greece",
+   "riserva": {
+    "cerca": "Greece",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "SE": {
    "nome": "Svezia",
@@ -2708,7 +2953,12 @@
     "gl": "SE",
     "ceid": "SE:sv"
    },
-   "gdelt": "sweden"
+   "gdelt": "sweden",
+   "riserva": {
+    "cerca": "Sverige (ekonomi OR politik OR regeringen)",
+    "lingua": "sv",
+    "paese": "SE"
+   }
   },
   "NO": {
    "nome": "Norvegia",
@@ -2719,7 +2969,12 @@
     "gl": "NO",
     "ceid": "NO:no"
    },
-   "gdelt": "norway"
+   "gdelt": "norway",
+   "riserva": {
+    "cerca": "Norway",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "ID": {
    "nome": "Indonesia",
@@ -2730,7 +2985,12 @@
     "gl": "ID",
     "ceid": "ID:id"
    },
-   "gdelt": "indonesia"
+   "gdelt": "indonesia",
+   "riserva": {
+    "cerca": "Indonesia (ekonomi OR politik OR pemerintah)",
+    "lingua": "id",
+    "paese": "ID"
+   }
   },
   "VN": {
    "nome": "Vietnam",
@@ -2741,7 +3001,12 @@
     "gl": "VN",
     "ceid": "VN:vi"
    },
-   "gdelt": "vietnam"
+   "gdelt": "vietnam",
+   "riserva": {
+    "cerca": "Vietnam",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "TH": {
    "nome": "Thailandia",
@@ -2752,7 +3017,12 @@
     "gl": "TH",
     "ceid": "TH:th"
    },
-   "gdelt": "thailand"
+   "gdelt": "thailand",
+   "riserva": {
+    "cerca": "ไทย (เศรษฐกิจ OR การเมือง)",
+    "lingua": "th",
+    "paese": "TH"
+   }
   },
   "PH": {
    "nome": "Filippine",
@@ -2763,13 +3033,23 @@
     "gl": "PH",
     "ceid": "PH:en"
    },
-   "gdelt": "philippines"
+   "gdelt": "philippines",
+   "riserva": {
+    "cerca": "Philippines (economy OR politics OR government)",
+    "lingua": "en-PH",
+    "paese": "PH"
+   }
   },
   "KP": {
    "nome": "Corea del Nord",
    "bandiera": "🇰🇵",
    "fonti": [],
-   "gdelt": "northkorea"
+   "gdelt": "northkorea",
+   "riserva": {
+    "cerca": "\"North Korea\"",
+    "lingua": "en-US",
+    "paese": "US"
+   }
   },
   "VE": {
    "nome": "Venezuela",
@@ -2780,7 +3060,12 @@
     "gl": "VE",
     "ceid": "VE:es-419"
    },
-   "gdelt": "venezuela"
+   "gdelt": "venezuela",
+   "riserva": {
+    "cerca": "Venezuela (economía OR política OR gobierno)",
+    "lingua": "es-419",
+    "paese": "VE"
+   }
   }
  },
  "categorie": {

@@ -22,6 +22,7 @@ const MAX_NOTIZIE = 200;
 const MAX_ELEMENTI_PER_FEED = 40;
 const MAX_FEED_PER_RICHIESTA = 40;    // il piano gratuito permette 50 richieste esterne
 const ATTESA_MASSIMA_MS = 8000;
+const ATTESA_CON_RISERVA_MS = 3000;   // Google News e fonti con riserva: se non rispondono subito, inutile aspettare
 
 const FONTE_PER_ID = new Map(FONTI.fonti.map((f) => [f.id, f]));
 
@@ -96,7 +97,12 @@ function collegamento(blocco) {
     blocco.match(/<link\b[^>]*href=["']([^"']+)["']/i);
   const rss = contenuto(blocco, ['link']);
   const url = decodifica(rss) || (atom ? atom[1] : '') || decodifica(contenuto(blocco, ['guid']));
-  return url.replace(/&amp;/g, '&');
+  return senzaBing(url.replace(/&amp;/g, '&'));
+}
+// Bing News fa passare i link da una sua pagina: prendiamo l'indirizzo vero del giornale
+function senzaBing(url) {
+  if (!/^https?:\/\/www\.bing\.com\/news\/apiclick/i.test(url)) return url;
+  try { return new URL(url).searchParams.get('url') || url; } catch { return url; }
 }
 
 const MAX_CARATTERI_FEED = 200000; // alcuni feed contengono gli articoli interi: leggiamo solo l'inizio
@@ -109,7 +115,7 @@ export function leggiFeed(xml, fonte) {
     if (!titolo) continue;
     const quando = Date.parse(decodifica(contenuto(b, ['pubDate', 'published', 'updated', 'dc:date', 'a10:updated'])).replace(/\s+[A-Z]{3,4}$/, (z) => ({ ' EST': ' -0500', ' EDT': ' -0400', ' CET': ' +0100', ' CEST': ' +0200' }[z] || z)));
     if (!Number.isFinite(quando)) continue;
-    let giornale = decodifica(contenuto(b, ['source']));
+    let giornale = decodifica(contenuto(b, ['source', 'News:Source']));
     if (fonte.url.includes('news.google.com')) {
       // Google News scrive "Titolo - Giornale"
       const pezzi = titolo.split(' - ');
@@ -142,11 +148,33 @@ function intestazioni(env) {
   };
 }
 
+// Memoria di Cloudflare solo per le risposte buone: un errore non va ricordato
+function memoriaCf(secondi) {
+  return { cacheEverything: true, cacheTtlByStatus: { '200-299': secondi, '300-599': 0 } };
+}
+
+// Google News e GDELT spesso rifiutano le richieste che arrivano da Cloudflare.
+// In quel caso si usa Bing News RSS (gratuito, senza chiave), ultime 24 ore: campo "riserva" in fonti.json.
 async function scaricaFeed(fonte, env) {
+  if (!fonte.riserva) return scaricaUno(fonte, env, fonte.url.includes('news.google.com') ? ATTESA_CON_RISERVA_MS : ATTESA_MASSIMA_MS);
+  try {
+    return await scaricaUno(fonte, env, ATTESA_CON_RISERVA_MS);
+  } catch (e) {
+    const b = fonte.riserva;
+    const url = `https://www.bing.com/news/search?q=${encodeURIComponent(b.cerca)}&format=rss&setlang=${b.lingua}&cc=${b.paese}&qft=interval%3d%227%22`;
+    try {
+      return await scaricaUno({ ...fonte, nome: 'Bing News', url }, env, ATTESA_MASSIMA_MS);
+    } catch (e2) {
+      throw new Error(`${e.message}; riserva Bing: ${e2.message}`);
+    }
+  }
+}
+
+async function scaricaUno(fonte, env, attesa) {
   const r = await fetch(fonte.url, {
     headers: intestazioni(env),
-    signal: AbortSignal.timeout(ATTESA_MASSIMA_MS),
-    cf: { cacheTtl: 300, cacheEverything: true },
+    signal: AbortSignal.timeout(attesa),
+    cf: memoriaCf(300),
   });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return leggiFeed(await r.text(), fonte);
@@ -195,6 +223,7 @@ function fontiPaese(codice) {
       id: `google-${codice}`,
       nome: `Google News ${p.nome}`,
       url: `https://news.google.com/rss?hl=${g.hl}&gl=${g.gl}&ceid=${encodeURIComponent(g.ceid)}`,
+      riserva: p.riserva,
     });
   } else if (p.gdelt) {
     // Paesi senza edizione di Google News: GDELT, archivio pubblico gratuito
@@ -202,6 +231,7 @@ function fontiPaese(codice) {
       id: `gdelt-${codice}`,
       nome: `GDELT ${p.nome}`,
       url: `https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:${p.gdelt}&mode=artlist&format=rss&maxrecords=75&timespan=1d&sort=datedesc`,
+      riserva: p.riserva,
     });
   }
   return lista;
@@ -214,9 +244,24 @@ function fontiCategoria(id) {
 // ---------------------------------------------------------------------
 //  Calendario economico (Forex Factory, versione JSON con fuso orario)
 // ---------------------------------------------------------------------
+// L'ultima copia buona resta nell'archivio KV: se il sito rifiuta, si usa quella.
 async function calendario(env) {
+  const copia = env.ARCHIVIO ? await env.ARCHIVIO.get('calendario', 'json') : null;
+  if (copia && Date.now() - copia.scaricato < MEMORIA_CALENDARIO * 1000) return copia;
+  try {
+    const nuovo = await scaricaCalendario(env);
+    nuovo.scaricato = Date.now();
+    if (env.ARCHIVIO) await env.ARCHIVIO.put('calendario', JSON.stringify(nuovo));
+    return nuovo;
+  } catch (e) {
+    // una copia con soli eventi passati farebbe credere che non ci sia niente in arrivo
+    if (copia && copia.eventi.some((x) => x.data > Date.now())) return { ...copia, copia_vecchia: true };
+    throw e;
+  }
+}
+async function scaricaCalendario(env) {
   const url = FONTI.calendario.url.replace(/\.xml$/, '.json');
-  const r = await fetch(url, { headers: intestazioni(env), signal: AbortSignal.timeout(ATTESA_MASSIMA_MS), cf: { cacheTtl: MEMORIA_CALENDARIO, cacheEverything: true } });
+  const r = await fetch(url, { headers: intestazioni(env), signal: AbortSignal.timeout(ATTESA_MASSIMA_MS), cf: memoriaCf(MEMORIA_CALENDARIO) });
   if (!r.ok) throw new Error(`Calendario: HTTP ${r.status}`);
   const valute = new Set(['USD', 'EUR', 'JPY', 'GBP', 'CHF', 'CNY']);
   const eventi = (await r.json())
@@ -275,7 +320,7 @@ export default {
       }
       if (parti[0] === 'agenda') return rispondi(AGENDA, 3600);
       if (parti[0] === 'calendario') {
-        return rispondi(await conMemoria('calendario', MEMORIA_CALENDARIO, () => calendario(env)), MEMORIA_CALENDARIO);
+        return rispondi(await conMemoria('calendario', MEMORIA_SECONDI, () => calendario(env)), MEMORIA_SECONDI);
       }
       if ((parti[0] === 'paese' || parti[0] === 'categoria') && parti[1]) {
         const id = parti[0] === 'paese' ? parti[1].toUpperCase() : parti[1].toLowerCase();

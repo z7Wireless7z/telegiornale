@@ -269,7 +269,11 @@ async function schermataAgenda() {
   contenuto.innerHTML = scheletro();
   const [agenda, cal] = await Promise.all([
     chiedi('/agenda').catch(() => memoria.leggi('agenda', null)),
-    chiedi('/calendario').catch(() => memoria.leggi('calendario', null)),
+    chiedi('/calendario').catch(() => {
+      // la copia salvata vale solo se ha ancora eventi futuri, altrimenti "nessun evento" sarebbe falso
+      const salvato = memoria.leggi('calendario', null);
+      return salvato && (salvato.eventi || []).some((e) => e.data > Date.now()) ? salvato : null;
+    }),
   ]);
   if (agenda) memoria.scrivi('agenda', agenda);
   if (cal) memoria.scrivi('calendario', cal);
