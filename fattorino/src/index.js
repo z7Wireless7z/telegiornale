@@ -51,6 +51,25 @@ const REGOLE_ASSET = Object.entries(PAROLE.asset).map(([etichetta, a]) => ({
 }));
 const ESCLUSIONI = compila(PAROLE.esclusioni);
 
+// Solo titoli in italiano o in inglese: Simone le altre lingue non le legge.
+// Nessuna IA: si guardano gli alfabeti, le lettere accentate e le parolette tipiche delle altre lingue.
+const ALTRO_ALFABETO = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Greek}\p{Script=Thai}\p{Script=Devanagari}\p{Script=Armenian}\p{Script=Georgian}]/u;
+const LETTERE_STRANIERE = /[áâãäåæçêëîïñôõöøœßúûüýÿąćčďęěğıłńňőřśşšťůűźżžđ]/giu;
+const PAROLE_STRANIERE = new Set([
+  'der', 'das', 'und', 'für', 'nicht', 'ist', 'auf', 'bei', 'nach', 'sich', 'zum', 'zur', 'vom', 'wird', 'sind', 'eine', 'einen', 'dem', 'auch', 'noch', // tedesco
+  'les', 'des', 'une', 'pour', 'avec', 'sur', 'dans', 'pas', 'aux', 'du', 'au', 'et', 'sont', 'ses', 'selon', 'cette', 'leur', // francese
+  'los', 'las', 'el', 'para', 'por', 'que', 'pero', 'sus', 'sobre', 'según', 'muy', // spagnolo
+  'não', 'os', 'dos', 'das', 'em', 'uma', 'ao', // portoghese
+  'az', 'és', 'egy', 'hogy', 'nem', // ungherese
+  'het', 'een', 'voor', 'niet', 'zijn', // olandese
+]);
+export function italianoOInglese(titolo) {
+  if (ALTRO_ALFABETO.test(titolo)) return false;
+  let punti = (titolo.match(LETTERE_STRANIERE) || []).length;
+  for (const p of titolo.toLowerCase().split(/[^\p{L}]+/u)) if (PAROLE_STRANIERE.has(p)) punti++;
+  return punti < 2; // un solo segno (es. "Erdoğan", "São Paulo") non basta per scartare
+}
+
 function etichetta(titolo) {
   const asset = [];
   let forte = false;
@@ -200,6 +219,7 @@ async function raccogli(fonti, env) {
     for (const n of r.value) {
       if (n.data < limite || n.data > Date.now() + 3600 * 1000) continue;
       if (trova(ESCLUSIONI, n.titolo)) continue;
+      if (!italianoOInglese(n.titolo)) continue;
       const k = chiave(n.titolo);
       if (viste.has(k)) continue;
       viste.add(k);

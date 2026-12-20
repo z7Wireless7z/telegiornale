@@ -597,9 +597,9 @@
    "asset_ricerca": "BTC, oro, memecoin",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser. | il sito cftc.gov blocca i programmi (errore 403): si passa da Google News",
+   "note": "Derivati e perpetual USA, dichiarazioni Chair Selig, report COT (~2/sett.); verificato attivo su aggregatori ma protetto da anti-bot: usare User-Agent browser. | il sito cftc.gov blocca i programmi (errore 403): si passa da Google News | 20/12/2026: con \"CFTC\" da sola Bing dava pubblicità di scommesse sportive",
    "riserva": {
-    "cerca": "CFTC",
+    "cerca": "CFTC crypto",
     "lingua": "en-US",
     "paese": "US"
    }
@@ -2888,7 +2888,6 @@
     "south-china-morning-post-economy",
     "cgtn-business",
     "asia-times",
-    "peoples-bank-of-china-pboc",
     "banca-popolare-cinese-via-google-news",
     "reuters-cina-via-google-news"
    ],
@@ -2911,8 +2910,6 @@
     "kyodo-news",
     "nikkei-asia",
     "the-japan-times",
-    "ministero-finanze-giappone-mof",
-    "nhk-news-jp",
     "bank-of-japan-whats-new-en",
     "banca-del-giappone-e-yen-via-google-news"
    ],
@@ -2956,9 +2953,7 @@
    "nome": "Germania",
    "bandiera": "🇩🇪",
    "fonti": [
-    "destatis-statistica-germania",
-    "deutsche-bundesbank-speeches",
-    "handelsblatt-top-themen"
+    "deutsche-bundesbank-speeches"
    ],
    "google": {
     "hl": "de",
@@ -3008,9 +3003,6 @@
    "nome": "Svizzera",
    "bandiera": "🇨🇭",
    "fonti": [
-    "news-service-bund-governo-svizzero",
-    "srf-news-svizzera",
-    "swi-swissinfo-ch-top-news",
     "swiss-national-bank-monetary-policy",
     "bns-annunci-ad-hoc",
     "swissinfo-italiano"
@@ -3045,7 +3037,6 @@
    "nome": "Russia",
    "bandiera": "🇷🇺",
    "fonti": [
-    "banca-centrale-di-russia-cbr",
     "tass",
     "the-moscow-times",
     "meduza-en",
@@ -3612,12 +3603,10 @@
     "bce-press-releases-speeches",
     "bce-statistical-press-releases",
     "bank-of-japan-whats-new-en",
-    "bank-of-japan-whats-new-jp",
     "bank-of-england-news-mpc",
     "bank-of-england-speeches",
     "swiss-national-bank-monetary-policy",
     "swiss-national-bank-all-news",
-    "peoples-bank-of-china-pboc",
     "bis-central-bankers-speeches",
     "u-s-bls-principal-economic-indicators",
     "u-s-bls-cpi-inflazione-usa",
