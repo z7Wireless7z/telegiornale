@@ -1,5 +1,5 @@
 {
- "versione": "2026-11-29",
+ "versione": "2026-12-20",
  "spiegazione": "Rubrica delle fonti del fattorino. stato: da_provare / funziona / non_funziona (lo aggiorna strumenti/prova_feed.mjs). trovata_da: quale ricerca ha trovato la fonte.",
  "calendario": {
   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
@@ -2298,6 +2298,532 @@
    "affidabilita": "alta",
    "paywall": "no",
    "note": "Aggiunta dal piano"
+  },
+  {
+   "id": "the-cryptonomist",
+   "nome": "The Cryptonomist",
+   "url": "https://cryptonomist.ch/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "beincrypto-italia",
+   "nome": "BeInCrypto Italia",
+   "url": "https://it.beincrypto.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin, oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "criptovaluta-it",
+   "nome": "Criptovaluta.it",
+   "url": "https://www.criptovaluta.it/feed",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "cryptonews-italia",
+   "nome": "Cryptonews Italia",
+   "url": "https://cryptonews.com/it/news/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin, BGB",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "investing-it-criptovalute",
+   "nome": "Investing.com Italia - Criptovalute",
+   "url": "https://it.investing.com/rss/news_301.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "criptovalute-via-google-news-italiano",
+   "nome": "Criptovalute (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(Bitcoin+OR+criptovalute+OR+%22mercato+crypto%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Crypto - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "Bitcoin OR criptovalute",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "investing-it-forex",
+   "nome": "Investing.com Italia - Forex",
+   "url": "https://it.investing.com/rss/news_1.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro e forex - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, dollaro, euro, yen",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "investing-it-materie-prime",
+   "nome": "Investing.com Italia - Materie prime",
+   "url": "https://it.investing.com/rss/news_11.rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro e materie prime - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio, gas",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "money-it",
+   "nome": "Money.it",
+   "url": "https://www.money.it/spip.php?page=backend",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro e forex - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, dollaro, euro, BTC",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Feed grande con gli articoli interi: il fattorino legge solo l'inizio. Se compare l'errore 1102 toglierlo per primo."
+  },
+  {
+   "id": "wall-street-italia",
+   "nome": "Wall Street Italia",
+   "url": "https://www.wallstreetitalia.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro e forex - Italiano",
+   "tipo": "sito specializzato",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "dollaro, euro, oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "teleborsa-economia",
+   "nome": "Teleborsa - Economia",
+   "url": "https://teleborsa.ansa.it/categoria/notiziario/economia/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Economia - Italiano",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "euro, gas, dati",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "oro-via-google-news-italiano",
+   "nome": "Oro (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(%22prezzo+dell%27oro%22+OR+%22quotazione+oro%22+OR+%22oro+spot%22+OR+%22XAU%2FUSD%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana. \"oro\" da solo pescherebbe le medaglie d'oro dello sport",
+   "riserva": {
+    "cerca": "\"prezzo dell'oro\" OR \"quotazione oro\"",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "fed-dollaro-via-google-news-italiano",
+   "nome": "Fed e dollaro (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+Fed+OR+dollaro+OR+Powell+OR+Warsh)+(tassi+OR+inflazione+OR+cambio)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Oro e forex - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "dollaro, oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "Fed tassi OR dollaro",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "banca-d-italia-comunicati",
+   "nome": "Banca d'Italia - Comunicati stampa",
+   "url": "https://www.bancaditalia.it/util/index.rss.html?sezione=/media/comunicati&lingua=it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali - Italiano",
+   "tipo": "ufficiale",
+   "lingua": "IT",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, BTP",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Ufficiale. Esce anche poche volte al mese: ferma non vuol dire rotta"
+  },
+  {
+   "id": "banca-d-italia-comunicati-bce",
+   "nome": "Banca d'Italia - Comunicati stampa BCE (in italiano)",
+   "url": "https://www.bancaditalia.it/util/index.rss.html?sezione=/media/bce-comunicati&lingua=it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali - Italiano",
+   "tipo": "ufficiale",
+   "lingua": "IT",
+   "velocita": "ore (traduzione)",
+   "asset_ricerca": "euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Ufficiale: una selezione dei comunicati BCE tradotti in italiano, arrivano dopo quelli inglesi"
+  },
+  {
+   "id": "istat-comunicati",
+   "nome": "Istat - Comunicati",
+   "url": "https://www.istat.it/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Dati - Italiano",
+   "tipo": "ufficiale",
+   "lingua": "IT",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, BTP",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Ufficiale: inflazione, PIL, lavoro in Italia"
+  },
+  {
+   "id": "banche-centrali-via-google-news-italiano",
+   "nome": "Banche centrali (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(BCE+OR+Fed+OR+%22Banca+centrale%22+OR+%22Banca+del+Giappone%22+OR+Lagarde)+tassi+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Banche centrali - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, dollaro, euro, yen",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "BCE OR Fed tassi",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "petrolio-gas-via-google-news-italiano",
+   "nome": "Petrolio e gas (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(%22prezzo+del+petrolio%22+OR+Brent+OR+WTI+OR+OPEC+OR+%22prezzo+del+gas%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Petrolio - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "petrolio, gas, oro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "prezzo petrolio OR OPEC OR prezzo gas",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "ansa-mondo",
+   "nome": "ANSA - Mondo",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica - Italiano",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "2-10 minuti",
+   "asset_ricerca": "oro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "adnkronos-esteri",
+   "nome": "Adnkronos - Esteri",
+   "url": "https://www.adnkronos.com/RSS_Esteri.xml",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica - Italiano",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "agenzia-nova",
+   "nome": "Agenzia Nova",
+   "url": "https://www.agenzianova.com/feed/",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica - Italiano",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio, euro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Agenzia italiana di esteri e geopolitica. Non ho potuto aprirla dal mio strumento: conta la prova sul fattorino"
+  },
+  {
+   "id": "consiglio-ue-comunicati-it",
+   "nome": "Consiglio dell'Unione Europea - Comunicati (italiano)",
+   "url": "https://www.consilium.europa.eu/it/rss/pressreleases.ashx",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica - Italiano",
+   "tipo": "ufficiale",
+   "lingua": "IT",
+   "velocita": "Istantaneo (al rilascio)",
+   "asset_ricerca": "euro, sanzioni",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Ufficiale, versione italiana. Qualche titolo resta in inglese"
+  },
+  {
+   "id": "geopolitica-via-google-news-italiano",
+   "nome": "Dazi, sanzioni e guerre (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(dazi+OR+sanzioni+OR+%22cessate+il+fuoco%22+OR+Hormuz+OR+Nato+OR+escalation)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Geopolitica - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio, dollaro",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "dazi OR sanzioni OR \"cessate il fuoco\"",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "swissinfo-italiano",
+   "nome": "SWI swissinfo.ch - Prima pagina (italiano)",
+   "url": "https://cdn.prod.swi-services.ch/rss/ita/rssxml/top-news/rss",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Paesi - Svizzera",
+   "tipo": "agenzia",
+   "lingua": "IT",
+   "velocita": "5-20 minuti",
+   "asset_ricerca": "franco svizzero, euro, oro",
+   "affidabilita": "alta",
+   "paywall": "no",
+   "note": "Fonte italiana aggiunta il 20/12/2026"
+  },
+  {
+   "id": "hack-crypto-via-google-news-italiano",
+   "nome": "Hack e truffe crypto (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(hack+OR+%22attacco+hacker%22+OR+exploit+OR+furto+OR+truffa)+(crypto+OR+criptovalute+OR+exchange)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Sicurezza crypto - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BTC, memecoin, BGB",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "hack crypto OR \"attacco hacker\" criptovalute",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "memecoin-via-google-news-italiano",
+   "nome": "Memecoin e Solana (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(memecoin+OR+%22meme+coin%22+OR+%22pump.fun%22+OR+Solana+OR+PEPE+OR+BONK)+crypto+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Memecoin - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "memecoin",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "memecoin OR Solana crypto",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "medio-oriente-via-google-news-italiano",
+   "nome": "Medio Oriente (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(Israele+OR+Iran+OR+Gaza+OR+Libano+OR+Siria+OR+Yemen+OR+%22Arabia+Saudita%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Paesi - Medio Oriente",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "oro, petrolio",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana aggiunta il 20/12/2026",
+   "riserva": {
+    "cerca": "Israele OR Iran OR Gaza",
+    "lingua": "it",
+    "paese": "IT"
+   }
+  },
+  {
+   "id": "bitget-via-google-news-italiano",
+   "nome": "Bitget (via Google News, italiano)",
+   "url": "https://news.google.com/rss/search?q=(Bitget+OR+%22Bitget+Token%22)+when:1d&hl=it&gl=IT&ceid=IT:it",
+   "stato": "da_provare",
+   "trovata_da": [
+    "claude"
+   ],
+   "area_ricerca": "Bitget - Italiano",
+   "tipo": "aggregatore",
+   "lingua": "IT",
+   "velocita": "minuti",
+   "asset_ricerca": "BGB",
+   "affidabilita": "media",
+   "paywall": "no",
+   "note": "Ricerca italiana. Mai \"BGB\" da sola: pesca la polizia del Bangladesh",
+   "riserva": {
+    "cerca": "Bitget",
+    "lingua": "it",
+    "paese": "IT"
+   }
   }
  ],
  "paesi": {
@@ -2306,7 +2832,11 @@
    "bandiera": "🇮🇹",
    "fonti": [
     "ansa-economia",
-    "il-sole-24-ore-finanza"
+    "il-sole-24-ore-finanza",
+    "istat-comunicati",
+    "banca-d-italia-comunicati",
+    "teleborsa-economia",
+    "wall-street-italia"
    ],
    "google": {
     "hl": "it",
@@ -2345,9 +2875,9 @@
    },
    "gdelt": "unitedstates",
    "riserva": {
-    "cerca": "US (economy OR politics OR government)",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "\"Stati Uniti\" OR Usa",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "CN": {
@@ -2369,9 +2899,9 @@
    },
    "gdelt": "china",
    "riserva": {
-    "cerca": "China",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Cina",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "JP": {
@@ -2393,9 +2923,9 @@
    },
    "gdelt": "japan",
    "riserva": {
-    "cerca": "日本 (経済 OR 政治 OR 政府)",
-    "lingua": "ja",
-    "paese": "JP"
+    "cerca": "Giappone",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "GB": {
@@ -2417,9 +2947,9 @@
    },
    "gdelt": "unitedkingdom",
    "riserva": {
-    "cerca": "UK (economy OR politics OR government)",
-    "lingua": "en-GB",
-    "paese": "GB"
+    "cerca": "\"Regno Unito\" OR Londra",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "DE": {
@@ -2437,9 +2967,9 @@
    },
    "gdelt": "germany",
    "riserva": {
-    "cerca": "Deutschland (Wirtschaft OR Politik OR Regierung)",
-    "lingua": "de",
-    "paese": "DE"
+    "cerca": "Germania",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "FR": {
@@ -2453,9 +2983,9 @@
    },
    "gdelt": "france",
    "riserva": {
-    "cerca": "France (économie OR politique OR gouvernement)",
-    "lingua": "fr",
-    "paese": "FR"
+    "cerca": "Francia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "ES": {
@@ -2469,9 +2999,9 @@
    },
    "gdelt": "spain",
    "riserva": {
-    "cerca": "España (economía OR política OR gobierno)",
-    "lingua": "es",
-    "paese": "ES"
+    "cerca": "Spagna",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "CH": {
@@ -2482,7 +3012,8 @@
     "srf-news-svizzera",
     "swi-swissinfo-ch-top-news",
     "swiss-national-bank-monetary-policy",
-    "bns-annunci-ad-hoc"
+    "bns-annunci-ad-hoc",
+    "swissinfo-italiano"
    ],
    "google": {
     "hl": "de",
@@ -2491,9 +3022,9 @@
    },
    "gdelt": "switzerland",
    "riserva": {
-    "cerca": "Schweiz (Wirtschaft OR Politik OR Bundesrat)",
-    "lingua": "de",
-    "paese": "CH"
+    "cerca": "Svizzera",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "EU": {
@@ -2503,10 +3034,11 @@
     "bce-press-releases-speeches",
     "bce-statistical-press-releases",
     "eurostat-news-releases",
-    "consiglio-dellunione-europea-press",
     "politico-europe",
     "esma-news-mica-ue",
-    "eba-news-mica-stablecoin-ue"
+    "eba-news-mica-stablecoin-ue",
+    "consiglio-ue-comunicati-it",
+    "banca-d-italia-comunicati-bce"
    ]
   },
   "RU": {
@@ -2527,8 +3059,8 @@
    "gdelt": "russia",
    "riserva": {
     "cerca": "Russia",
-    "lingua": "en-US",
-    "paese": "US"
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "UA": {
@@ -2544,9 +3076,9 @@
    },
    "gdelt": "ukraine",
    "riserva": {
-    "cerca": "Ukraine",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Ucraina",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "MO": {
@@ -2558,7 +3090,9 @@
     "al-monitor",
     "iran-international-en",
     "middle-east-eye",
-    "reuters-medio-oriente-via-google-news"
+    "reuters-medio-oriente-via-google-news",
+    "agenzia-nova",
+    "medio-oriente-via-google-news-italiano"
    ]
   },
   "IL": {
@@ -2574,9 +3108,9 @@
    },
    "gdelt": "israel",
    "riserva": {
-    "cerca": "Israel",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Israele",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "IR": {
@@ -2588,8 +3122,8 @@
    "gdelt": "iran",
    "riserva": {
     "cerca": "Iran",
-    "lingua": "en-US",
-    "paese": "US"
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "SA": {
@@ -2603,9 +3137,9 @@
    },
    "gdelt": "saudiarabia",
    "riserva": {
-    "cerca": "السعودية",
-    "lingua": "ar",
-    "paese": "SA"
+    "cerca": "\"Arabia Saudita\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "AE": {
@@ -2619,9 +3153,9 @@
    },
    "gdelt": "unitedarabemirates",
    "riserva": {
-    "cerca": "الإمارات",
-    "lingua": "ar",
-    "paese": "AE"
+    "cerca": "\"Emirati Arabi\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "TR": {
@@ -2635,9 +3169,9 @@
    },
    "gdelt": "turkey",
    "riserva": {
-    "cerca": "Türkiye (ekonomi OR siyaset OR hükümet)",
-    "lingua": "tr",
-    "paese": "TR"
+    "cerca": "Turchia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "IN": {
@@ -2651,9 +3185,9 @@
    },
    "gdelt": "india",
    "riserva": {
-    "cerca": "India (economy OR politics OR government)",
-    "lingua": "en-IN",
-    "paese": "IN"
+    "cerca": "India",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "KR": {
@@ -2667,9 +3201,9 @@
    },
    "gdelt": "southkorea",
    "riserva": {
-    "cerca": "한국 (경제 OR 정치 OR 정부)",
-    "lingua": "ko",
-    "paese": "KR"
+    "cerca": "\"Corea del Sud\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "TW": {
@@ -2683,9 +3217,9 @@
    },
    "gdelt": "taiwan",
    "riserva": {
-    "cerca": "台灣 (經濟 OR 政治 OR 政府)",
-    "lingua": "zh-TW",
-    "paese": "TW"
+    "cerca": "Taiwan",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "HK": {
@@ -2699,9 +3233,9 @@
    },
    "gdelt": "hongkong",
    "riserva": {
-    "cerca": "香港 (經濟 OR 政治 OR 政府)",
-    "lingua": "zh-HK",
-    "paese": "HK"
+    "cerca": "\"Hong Kong\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "SG": {
@@ -2715,9 +3249,9 @@
    },
    "gdelt": "singapore",
    "riserva": {
-    "cerca": "Singapore (economy OR politics OR government)",
-    "lingua": "en-SG",
-    "paese": "SG"
+    "cerca": "Singapore",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "AU": {
@@ -2731,9 +3265,9 @@
    },
    "gdelt": "australia",
    "riserva": {
-    "cerca": "Australia (economy OR politics OR government)",
-    "lingua": "en-AU",
-    "paese": "AU"
+    "cerca": "Australia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "CA": {
@@ -2747,9 +3281,9 @@
    },
    "gdelt": "canada",
    "riserva": {
-    "cerca": "Canada (economy OR politics OR government)",
-    "lingua": "en-CA",
-    "paese": "CA"
+    "cerca": "Canada",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "MX": {
@@ -2763,9 +3297,9 @@
    },
    "gdelt": "mexico",
    "riserva": {
-    "cerca": "México (economía OR política OR gobierno)",
-    "lingua": "es-419",
-    "paese": "MX"
+    "cerca": "Messico",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "BR": {
@@ -2779,9 +3313,9 @@
    },
    "gdelt": "brazil",
    "riserva": {
-    "cerca": "Brasil (economia OR política OR governo)",
-    "lingua": "pt-BR",
-    "paese": "BR"
+    "cerca": "Brasile",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "AR": {
@@ -2795,9 +3329,9 @@
    },
    "gdelt": "argentina",
    "riserva": {
-    "cerca": "Argentina (economía OR política OR gobierno)",
-    "lingua": "es-419",
-    "paese": "AR"
+    "cerca": "Argentina",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "ZA": {
@@ -2811,9 +3345,9 @@
    },
    "gdelt": "southafrica",
    "riserva": {
-    "cerca": "South Africa (economy OR politics OR government)",
-    "lingua": "en-ZA",
-    "paese": "ZA"
+    "cerca": "Sudafrica",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "NG": {
@@ -2827,9 +3361,9 @@
    },
    "gdelt": "nigeria",
    "riserva": {
-    "cerca": "Nigeria (economy OR politics OR government)",
-    "lingua": "en-NG",
-    "paese": "NG"
+    "cerca": "Nigeria",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "EG": {
@@ -2843,9 +3377,9 @@
    },
    "gdelt": "egypt",
    "riserva": {
-    "cerca": "Egypt",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Egitto",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "NL": {
@@ -2859,9 +3393,9 @@
    },
    "gdelt": "netherlands",
    "riserva": {
-    "cerca": "Nederland (economie OR politiek OR kabinet)",
-    "lingua": "nl",
-    "paese": "NL"
+    "cerca": "Olanda OR \"Paesi Bassi\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "BE": {
@@ -2875,9 +3409,9 @@
    },
    "gdelt": "belgium",
    "riserva": {
-    "cerca": "Belgique (économie OR politique OR gouvernement)",
-    "lingua": "fr",
-    "paese": "BE"
+    "cerca": "Belgio",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "AT": {
@@ -2891,9 +3425,9 @@
    },
    "gdelt": "austria",
    "riserva": {
-    "cerca": "Österreich",
-    "lingua": "de-DE",
-    "paese": "DE"
+    "cerca": "Austria",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "PL": {
@@ -2907,9 +3441,9 @@
    },
    "gdelt": "poland",
    "riserva": {
-    "cerca": "Polska (gospodarka OR polityka OR rząd)",
-    "lingua": "pl",
-    "paese": "PL"
+    "cerca": "Polonia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "PT": {
@@ -2923,9 +3457,9 @@
    },
    "gdelt": "portugal",
    "riserva": {
-    "cerca": "Portugal (economia OR política OR governo)",
-    "lingua": "pt-PT",
-    "paese": "PT"
+    "cerca": "Portogallo",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "GR": {
@@ -2939,9 +3473,9 @@
    },
    "gdelt": "greece",
    "riserva": {
-    "cerca": "Greece",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Grecia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "SE": {
@@ -2955,9 +3489,9 @@
    },
    "gdelt": "sweden",
    "riserva": {
-    "cerca": "Sverige (ekonomi OR politik OR regeringen)",
-    "lingua": "sv",
-    "paese": "SE"
+    "cerca": "Svezia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "NO": {
@@ -2971,9 +3505,9 @@
    },
    "gdelt": "norway",
    "riserva": {
-    "cerca": "Norway",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "Norvegia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "ID": {
@@ -2987,9 +3521,9 @@
    },
    "gdelt": "indonesia",
    "riserva": {
-    "cerca": "Indonesia (ekonomi OR politik OR pemerintah)",
-    "lingua": "id",
-    "paese": "ID"
+    "cerca": "Indonesia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "VN": {
@@ -3004,8 +3538,8 @@
    "gdelt": "vietnam",
    "riserva": {
     "cerca": "Vietnam",
-    "lingua": "en-US",
-    "paese": "US"
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "TH": {
@@ -3019,9 +3553,9 @@
    },
    "gdelt": "thailand",
    "riserva": {
-    "cerca": "ไทย (เศรษฐกิจ OR การเมือง)",
-    "lingua": "th",
-    "paese": "TH"
+    "cerca": "Thailandia",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "PH": {
@@ -3035,9 +3569,9 @@
    },
    "gdelt": "philippines",
    "riserva": {
-    "cerca": "Philippines (economy OR politics OR government)",
-    "lingua": "en-PH",
-    "paese": "PH"
+    "cerca": "Filippine",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "KP": {
@@ -3046,9 +3580,9 @@
    "fonti": [],
    "gdelt": "northkorea",
    "riserva": {
-    "cerca": "\"North Korea\"",
-    "lingua": "en-US",
-    "paese": "US"
+    "cerca": "\"Corea del Nord\"",
+    "lingua": "it",
+    "paese": "IT"
    }
   },
   "VE": {
@@ -3062,9 +3596,9 @@
    },
    "gdelt": "venezuela",
    "riserva": {
-    "cerca": "Venezuela (economía OR política OR gobierno)",
-    "lingua": "es-419",
-    "paese": "VE"
+    "cerca": "Venezuela",
+    "lingua": "it",
+    "paese": "IT"
    }
   }
  },
@@ -3097,27 +3631,26 @@
     "fed-tutti-i-comunicati",
     "bce-pubblicazioni",
     "bns-comunicati",
-    "bns-annunci-ad-hoc"
+    "bns-annunci-ad-hoc",
+    "banca-d-italia-comunicati",
+    "banca-d-italia-comunicati-bce",
+    "istat-comunicati",
+    "banche-centrali-via-google-news-italiano"
    ]
   },
   "oro-forex": {
    "nome": "Oro e forex",
    "icona": "🥇",
    "fonti": [
-    "investinglive-ex-forexlive-all-breaking",
-    "investinglive-central-banks",
-    "fxstreet-latest-news",
-    "bloomberg-markets",
-    "wall-street-journal-markets",
-    "marketwatch-top-stories",
-    "investing-com-forex-news",
-    "investing-com-commodities-futures",
-    "mining-com",
-    "myfxbook-streaming-forex-news",
-    "sky-news-business",
-    "reuters-business-via-google-news",
-    "reuters-oro-via-google-news",
-    "kitco-oro-via-google-news"
+    "investing-it-forex",
+    "investing-it-materie-prime",
+    "money-it",
+    "wall-street-italia",
+    "il-sole-24-ore-finanza",
+    "ansa-economia",
+    "teleborsa-economia",
+    "oro-via-google-news-italiano",
+    "fed-dollaro-via-google-news-italiano"
    ]
   },
   "crypto": {
@@ -3129,19 +3662,13 @@
     "cftc-press-releases",
     "esma-news-mica-ue",
     "eba-news-mica-stablecoin-ue",
-    "the-block",
-    "coindesk",
-    "wu-blockchain-substack",
-    "decrypt",
-    "protos",
-    "dl-news",
-    "cryptoslate",
-    "bitcoin-magazine",
-    "investinglive-cryptocurrency",
-    "cointelegraph-main",
-    "investing-com-cryptocurrency",
-    "fxstreet-crypto",
-    "cftc-enforcement"
+    "cftc-enforcement",
+    "the-cryptonomist",
+    "beincrypto-italia",
+    "criptovaluta-it",
+    "cryptonews-italia",
+    "investing-it-criptovalute",
+    "criptovalute-via-google-news-italiano"
    ]
   },
   "sicurezza-crypto": {
@@ -3151,7 +3678,8 @@
     "cointelegraph-hacks",
     "rekt-news",
     "web3-is-going-just-great",
-    "trail-of-bits-blog"
+    "trail-of-bits-blog",
+    "hack-crypto-via-google-news-italiano"
    ]
   },
   "memecoin": {
@@ -3161,7 +3689,8 @@
     "solana-forum-latest",
     "ethereum-foundation-blog",
     "memecoin-pump-fun-bonk-pepe-via-google-news",
-    "balene-e-movimenti-on-chain-via-google-news"
+    "balene-e-movimenti-on-chain-via-google-news",
+    "memecoin-via-google-news-italiano"
    ]
   },
   "bitget": {
@@ -3172,7 +3701,8 @@
     "coinbase-global-sec-edgar-atom",
     "coinbase-status",
     "coinbase-exchange-status",
-    "bitget-e-bgb-via-google-news"
+    "bitget-e-bgb-via-google-news",
+    "bitget-via-google-news-italiano"
    ]
   },
   "materie-prime": {
@@ -3182,10 +3712,9 @@
     "eia-press-releases",
     "eia-whats-new",
     "eia-today-in-energy",
-    "oilprice-com-main",
-    "rigzone-latest-news",
     "opec-notizie",
-    "reuters-materie-prime-via-google-news"
+    "investing-it-materie-prime",
+    "petrolio-gas-via-google-news-italiano"
    ]
   },
   "geopolitica": {
@@ -3196,17 +3725,19 @@
     "u-s-federal-register-all-documents",
     "white-house-presidential-actions",
     "u-s-dept-of-defense-pentagono",
-    "consiglio-dellunione-europea-press",
     "uk-ofsi-financial-sanctions-atom",
-    "sky-news-world"
+    "ansa-mondo",
+    "adnkronos-esteri",
+    "agenzia-nova",
+    "consiglio-ue-comunicati-it",
+    "geopolitica-via-google-news-italiano"
    ]
   },
   "ia": {
    "nome": "Intelligenza artificiale",
    "icona": "🤖",
    "fonti": [
-    "intelligenza-artificiale-via-google-news-italian",
-    "intelligenza-artificiale-via-google-news-inglese"
+    "intelligenza-artificiale-via-google-news-italian"
    ]
   }
  },

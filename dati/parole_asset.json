@@ -23,7 +23,14 @@
     "gold reserves",
     "riserve auree",
     "Hormuz",
-    "escalation"
+    "escalation",
+    "taglio dei tassi",
+    "tagli ai tassi",
+    "rialzo dei tassi",
+    "buste paga non agricole",
+    "beni rifugio",
+    "riserve d'oro",
+    "acquisti di oro"
    ],
    "normali": [
     "oro",
@@ -60,7 +67,15 @@
     "Israel",
     "occupazione",
     "disoccupazione",
-    "debito USA"
+    "debito USA",
+    "prezzo dell'oro",
+    "quotazione oro",
+    "metalli preziosi",
+    "lingotti",
+    "argento",
+    "tregua",
+    "Medio Oriente",
+    "Gaza"
    ]
   },
   "USD": {
@@ -81,7 +96,12 @@
     "dot plot",
     "Beige Book",
     "shutdown",
-    "debt ceiling"
+    "debt ceiling",
+    "richieste di sussidio",
+    "sussidi di disoccupazione",
+    "tetto del debito",
+    "verbali della Fed",
+    "buste paga non agricole"
    ],
    "normali": [
     "dollaro",
@@ -115,7 +135,12 @@
     "hawkish",
     "dovish",
     "verbali Fed",
-    "FOMC minutes"
+    "FOMC minutes",
+    "dollaro USA",
+    "biglietto verde",
+    "Federal Reserve",
+    "Tesoro americano",
+    "rendimenti dei Treasury"
    ]
   },
   "EUR": {
@@ -128,7 +153,11 @@
     "deposit rate",
     "HICP",
     "flash HICP",
-    "Governing Council"
+    "Governing Council",
+    "Banca centrale europea",
+    "tasso sui depositi",
+    "Consiglio direttivo",
+    "inflazione nell'Eurozona"
    ],
    "normali": [
     "euro",
@@ -159,7 +188,15 @@
     "PIL Eurozona",
     "Commissione Europea",
     "Brussels",
-    "Bruxelles"
+    "Bruxelles",
+    "Eurozona",
+    "zona euro",
+    "area euro",
+    "Eurostat",
+    "Istat",
+    "Banca d'Italia",
+    "Panetta",
+    "spread Btp-Bund"
    ]
   },
   "JPY": {
@@ -174,7 +211,9 @@
     "intervento valutario",
     "FX intervention",
     "currency intervention",
-    "rate check"
+    "rate check",
+    "intervento sullo yen",
+    "intervento sul cambio"
    ],
    "normali": [
     "yen",
@@ -193,7 +232,8 @@
     "JGB",
     "JGB yields",
     "carry trade",
-    "Outlook Report"
+    "Outlook Report",
+    "Giappone"
    ]
   },
   "BTC": {
@@ -219,7 +259,13 @@
     "Strategic Bitcoin Reserve",
     "riserva strategica",
     "CLARITY Act",
-    "GENIUS Act"
+    "GENIUS Act",
+    "ETF spot",
+    "ETF su Bitcoin",
+    "attacco hacker",
+    "furto di criptovalute",
+    "prelievi bloccati",
+    "riserva strategica di Bitcoin"
    ],
    "normali": [
     "Bitcoin",
@@ -251,7 +297,15 @@
     "enforcement",
     "outage",
     "crypto",
-    "criptovalute"
+    "criptovalute",
+    "criptovaluta",
+    "cripto",
+    "mercato crypto",
+    "Strategy",
+    "Ethereum",
+    "ETH",
+    "ETF Bitcoin",
+    "truffa crypto"
    ]
   },
   "MEMECOIN": {
@@ -269,7 +323,10 @@
     "rug pull",
     "Solana outage",
     "token unlock",
-    "cliff unlock"
+    "cliff unlock",
+    "quotazione su Binance",
+    "rimozione dalla quotazione",
+    "sblocco dei token"
    ],
    "normali": [
     "memecoin",
@@ -304,7 +361,8 @@
     "BONK burn",
     "short squeeze",
     "congestione Solana",
-    "listing"
+    "listing",
+    "balene crypto"
    ]
   },
   "BGB": {
@@ -319,7 +377,11 @@
     "security incident",
     "withdrawals paused",
     "withdrawals suspended",
-    "Bitget hack"
+    "Bitget hack",
+    "fondo di protezione",
+    "prova delle riserve",
+    "bruciatura BGB",
+    "burn di BGB"
    ],
    "normali": [
     "Bitget",
@@ -335,7 +397,9 @@
     "Bitget IPO",
     "UEX",
     "rToken",
-    "Kraken listing"
+    "Kraken listing",
+    "token Bitget",
+    "exchange Bitget"
    ]
   }
  },
@@ -359,6 +423,25 @@
   "referral",
   "will explode",
   "to $1",
-  "podcast"
+  "podcast",
+  "previsioni sul prezzo",
+  "previsione del prezzo",
+  "migliori crypto",
+  "migliori criptovalute",
+  "migliori memecoin",
+  "da comprare ora",
+  "potrebbe esplodere",
+  "contenuto sponsorizzato",
+  "comunicato sponsorizzato",
+  "il momentum migliora",
+  "soglia chiave",
+  "il grafico resta",
+  "guida all'acquisto",
+  "come investire in",
+  "medaglia d'oro",
+  "medaglie d'oro",
+  "pallone d'oro",
+  "disco d'oro",
+  "nozze d'oro"
  ]
 }
