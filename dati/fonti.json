@@ -2668,7 +2668,7 @@
    "id": "agenzia-nova",
    "nome": "Agenzia Nova",
    "url": "https://www.agenzianova.com/feed/",
-   "stato": "da_provare",
+   "stato": "non_funziona",
    "trovata_da": [
     "claude"
    ],
@@ -2679,7 +2679,7 @@
    "asset_ricerca": "oro, petrolio, euro",
    "affidabilita": "alta",
    "paywall": "no",
-   "note": "Agenzia italiana di esteri e geopolitica. Non ho potuto aprirla dal mio strumento: conta la prova sul fattorino"
+   "note": "Agenzia italiana di esteri e geopolitica. Non ho potuto aprirla dal mio strumento: conta la prova sul fattorino | 20/12/2026: dal fattorino risponde HTTP 404"
   },
   {
    "id": "consiglio-ue-comunicati-it",
